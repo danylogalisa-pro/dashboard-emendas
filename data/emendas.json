@@ -221,7 +221,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Foi enviado para a FMS em 19/11/2026. Está em análise de conformidade. Foi enviado para a Gerência de Engenharia em 30/12/2026"
+    "observacao": "Em 04/12/2026 enviado para AJU e DCP"
   },
   {
     "vereador": "BRUNO VILARINHO",
@@ -237,7 +237,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Foi enviado para a FMS em 19/11/2026. Está em análise de conformidade. Está em análise de conformidade. Foi enviado para a Gerência de Engenharia em 30/12/2026"
+    "observacao": "Em 04/12/2026 enviado para AJU e DCP"
   },
   {
     "vereador": "BRUNO VILARINHO",
@@ -1444,16 +1444,16 @@
     "ano": 2026,
     "processo": "00046.009555/2025-03",
     "emenda": "9/2026",
-    "projeto": "Implementação de AÇÕES de EDUCAÇÃO permanente no âmbito da assistência à saúde da FMS  (SAÚDE INCLUSIVA – ATENDIMENTO A PCD E TEA EM PERSPECTIVA MULTIPROFISSIONAL)",
+    "projeto": "Projeto Visão Infantil e Saúde Integral: Diagnóstico Oftalmológico\ncom Entrega de Óculos e Diagnóstico Ortopédico com Entrega de\nÓrteses Ortopédicas, e Avaliações Multiprofissionais em\nTeresina/PI — ZONA NORTE",
     "diretoria": "DAE",
     "tipo": "INDIRETA",
-    "beneficiario": "GRUPO AMIGOS DA VIDA – GAV",
+    "beneficiario": "Clínica Batista Peggy Pemble",
     "valor": 822000.0,
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Impedimento Técnico",
-    "observacao": "Em 25/11/2026 a pedido do vereador."
+    "situacao": "Em validação",
+    "observacao": "Em 04/12/2026 retornou para a FMS"
   },
   {
     "vereador": "LEONDIDAS JÚNIOR",
@@ -2237,7 +2237,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Ofício enviado para OSC em 11/11/2026. Entidade possui 15 dias para ajustes. OSC DEVOLVEU O PLANO EM 26/11/2026 E FOI ORIENTADA PARA AJUSTES."
+    "observacao": "Em 04/12/2026 enviado para AJU e GISAB com parecer técnico."
   },
   {
     "vereador": "VENANCIO",
