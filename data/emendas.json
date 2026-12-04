@@ -125,7 +125,7 @@
     "valorPago": 0.0,
     "percentualPago": 0.0,
     "situacao": "Em execução",
-    "observacao": "Processo da licitação: 00045.023247/2026-33 EDITAL DE PREGÃO ELETRÔNICO Nº 144/2026 (equipamentos hospitalares): SITUAÇÃO: EM 02/12/2026 , a PRESIDÊNCIA emitiu Decisão Administrativa 4232 (17595189) ACOLHO a decisão do pregoeiro (17528544), pelos seus próprios fundamentos, acrescidos das considerações acima expostas, e, com fulcro no art. 165, § 2º, da Lei nº 14.133/2021 e no item 17.5 do Edital, DECIDO CONHECER do recurso administrativo e, no mérito, NEGAR-LHE PROVIMENTO, mantendo integralmente a decisão que declarou vencedora a empresa AUDISERVICE ASSISTÊNCIA DE APARELHOS AUDITIVOS LTDA. nos itens 02 e 06 do Pregão Eletrônico nº 144/2026.. Processo de Licitação: 00045.056673/2025-22 ASSINATURA DA ATA DE REGISTRO DE PREÇOS Nº 00069/2026 - PREGÃO ELETRÔNICO Nº 78/2026 EM 12/11/2026 Nota de Empenho 7114/2026 (17316114), Nota de Empenho 7204/2026 (17385272) e Nota de Empenho 7205/2026 (17385431) foram assinados e enviados para as empresas."
+    "observacao": "Processo da licitação: 00045.023247/2026-33 EDITAL DE PREGÃO ELETRÔNICO Nº 144/2026 (equipamentos hospitalares): SITUAÇÃO: EM 03/12/2026 , Relatório DO AGENTE DE CONTRATAÇÃO (17617177). Processo de Licitação: 00045.056673/2025-22 ASSINATURA DA ATA DE REGISTRO DE PREÇOS Nº 00069/2026 - PREGÃO ELETRÔNICO Nº 78/2026 EM 12/11/2026 Nota de Empenho 7114/2026 (17316114), Nota de Empenho 7204/2026 (17385272) e Nota de Empenho 7205/2026 (17385431) foram assinados e enviados para as empresas."
   },
   {
     "vereador": "ANA FIDELIS",
@@ -1085,7 +1085,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Processo enviado para a SEMPLAN em 02/12/2026"
+    "observacao": "Emenda validada em 03/12/2026 e enviado para GEA solicitar empenho"
   },
   {
     "vereador": "ISMAEL SILVA",
@@ -1314,7 +1314,7 @@
   {
     "vereador": "JOAQUIM CALDAS",
     "ano": 2026,
-    "processo": "00046.009528/2025-53",
+    "processo": "Impedimento Técnico",
     "emenda": "1/2026",
     "projeto": "Realização de mutirões de consultas para redução de fila de espera de regulação pela FMS: Oftalmologia, Ortopedia e taumatologia, Cardiologia e Neuro.Realizar o Mutirão do Saúde dos Olhos constitui iniciativa de caráter técnico, assistencial e humanitário voltada à promoção da saúde ocular, prevenção da cegueira evitável, identificação precoce, diagnóstico e tratamento das principais doenças oftalmológicas de maior prevalência e impacto funcional e social, com ênfase na patologia retinopatia diabética, em especial no procedimento cirúrgico de Anti-Veg, conhecido como popularmente como Avastin. (ZONA NORTE)",
     "diretoria": "DRCAA",
@@ -1324,8 +1324,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "Em 10/11/2026 enviado para SEPLAG com impedimento técnico. Em 12/11/2026 reenviado para FMS. Processo está na DRCAA para emissão de parecer técnico."
+    "situacao": "Impedimento Técnico",
+    "observacao": "Em 03/12/2026 vereador solicitou impedimento técnico"
   },
   {
     "vereador": "JOAQUIM CALDAS",
@@ -2396,8 +2396,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "Foi reenviada para a FMS em 01/12/2026"
+    "situacao": "Impedimento Técnico",
+    "observacao": "Foi reenviada para a FMS em 01/12/2026. Vereador solicitou impedimento técnico em 03/12/2026"
   },
   {
     "vereador": "ZÉ NETO",
