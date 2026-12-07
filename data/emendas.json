@@ -317,7 +317,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Em 11/11/2026 enviado para a entidade para ajustes nos Plano de Trabalho. Prazo 15 dias. SEM RESPOSTA DA ENTIDADE ATÉ O MOMENTO"
+    "observacao": "Em 11/11/2026 enviado para a entidade para ajustes nos Plano de Trabalho. Prazo 15 dias. Entidade atualizou o plano em 04/12/2026."
   },
   {
     "vereador": "CARLOS RIBEIRO",
@@ -349,7 +349,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Em 11/11/2026 enviado para a entidade para ajustes nos Plano de Trabalho. Prazo 15 dias. SEM RESPOSTA  DA ENTIDADE ATÉ O MOMENTO"
+    "observacao": "Em 11/11/2026 enviado para a entidade para ajustes nos Plano de Trabalho. Prazo 15 dias.  Entidade atualizou o plano em 04/12/2026."
   },
   {
     "vereador": "CARPEJANNE GOMES",
@@ -541,7 +541,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Em 18/11/2026 assessoria jurídica emitiu um novo parecer. Em 19/11/2026 foi enviado ofício para a entidade adequar seu plano de trabalho de acordo com as recomendações da assessoria jurídica. ALTERAÇÕES DA CLÍNICA BATISTA ENVIADA EM 02/12/2026"
+    "observacao": "Em 04/12/2026 enviado para AJU e DCP"
   },
   {
     "vereador": "EDILBERTO BORGES",
@@ -829,7 +829,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Em 16/11/2026 foi enviado para FMS para análise técnica.Em 24/11/2026 enviado para OSC para ajustes. AJUSTES ENVIADOS EM 02/12/202"
+    "observacao": "Em 16/11/2026 foi enviado para FMS para análise técnica.Em 24/11/2026 enviado para OSC para ajustes. AJUSTES ENVIADOS EM 02/12/2026"
   },
   {
     "vereador": "ENZO SAMUEL",
@@ -1005,7 +1005,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Em 11/11/2026 enviado para a entidade para ajustes nos Plano de Trabalho. Prazo 15 dias. ATÉ O PRESENTE MOMENTO SEM RESPOSTA DA OSC."
+    "observacao": "Em 11/11/2026 enviado para a entidade para ajustes nos Plano de Trabalho. Prazo 15 dias. ENTIDADE ATUALIZOU O PLANO EM 04/12/2026."
   },
   {
     "vereador": "GUSTAVO CARVALHO",
@@ -1037,7 +1037,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "EM 16/10/2026 foi enviado para a DRCAA para emissão de parecer técnico. Em 13/11/2026 foi enviado para DAB para manifestação técnica conforme solicitação da DRCAA. Em 24/112026 OSC fez peticionamento externo como novo plano e cotações. OSC foi orientada a fazer ajustes. OSC AINDA NÃO ANEXOU NOVO PLANO DE TRABALHO"
+    "observacao": "NOVO PLANO ANEXADO EM 04/12/2026"
   },
   {
     "vereador": "ISMAEL SILVA",
@@ -1101,7 +1101,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Foi reenviado para a FMS em 01/12/2026 o vereador deseja permanecer com a Emenda em Valor integral para o instituto prismas."
+    "observacao": "ENTIDADE ENVIOU NOVO PLANO EM 04/12/2026"
   },
   {
     "vereador": "ISMAEL SILVA",
@@ -1229,7 +1229,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Processo foi enviado para a FMS em 18/11/2026. Em 26/11/2026 foi enviado parecer técnico par OSC para ajustes. NOVO PLANO DE TRABALHO NÃO ENVIADO ATÉ O MOMENTO."
+    "observacao": "Aguardando resposta dos ajustes pela OSC"
   },
   {
     "vereador": "JOÃO PEREIRA",
@@ -1314,34 +1314,34 @@
   {
     "vereador": "JOAQUIM CALDAS",
     "ano": 2026,
-    "processo": "Impedimento Técnico",
+    "processo": "00046.009528/2025-53",
     "emenda": "1/2026",
-    "projeto": "Realização de mutirões de consultas para redução de fila de espera de regulação pela FMS: Oftalmologia, Ortopedia e taumatologia, Cardiologia e Neuro.Realizar o Mutirão do Saúde dos Olhos constitui iniciativa de caráter técnico, assistencial e humanitário voltada à promoção da saúde ocular, prevenção da cegueira evitável, identificação precoce, diagnóstico e tratamento das principais doenças oftalmológicas de maior prevalência e impacto funcional e social, com ênfase na patologia retinopatia diabética, em especial no procedimento cirúrgico de Anti-Veg, conhecido como popularmente como Avastin. (ZONA NORTE)",
-    "diretoria": "DRCAA",
-    "tipo": "INDIRETA",
-    "beneficiario": "Associação Piauiense Desenvolver – APD",
+    "projeto": "Dispensação de Dietas e Fórmulas Adultos e Infantis pela GENUT/FMS",
+    "diretoria": "DAE",
+    "tipo": "DIRETA",
+    "beneficiario": "FMS",
     "valor": 411000.0,
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Impedimento Técnico",
-    "observacao": "Em 03/12/2026 vereador solicitou impedimento técnico"
+    "situacao": "Em validação",
+    "observacao": "Plano de trabalho pronto, ofício para validação pronto"
   },
   {
     "vereador": "JOAQUIM CALDAS",
     "ano": 2026,
     "processo": "00046.009532/2025-42",
     "emenda": "5/2026",
-    "projeto": "Realização de multirões de consultas para redução de fila de espera de regulação pela FMS: Oftalmologia, Ortopedia e taumatologia, Cardiologia e Neuro. Execução de ação itinerante intensiva de rastreamento mamográfico no município de Teresina/PI por meio de Unidade Móvel de Mamografia Digital, percorrendo bairros e territórios de abrangência das UBS/ESF, com prioridade para regiões periféricas com baixa oferta local de mamografia e maior vulnerabilidade socioeconômica, visando a realização de 3.000 (três mil) mamografias digitais bilaterais com emissão de laudo médico especializado.",
+    "projeto": "AQUISIÇÃO DE MEDICAMENTOS E INSUMOS PARA ATENÇÃO ESPECIALIZADA (HOSPITAIS, UPAS, MATERNIDADES E CAPS)",
     "diretoria": "DAE",
-    "tipo": "INDIRETA",
-    "beneficiario": "INSTITUTO DE PREVENCAO A SAUDE DA MULHER",
+    "tipo": "DIRETA",
+    "beneficiario": "FMS",
     "valor": 757000.0,
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Impedimento Técnico",
-    "observacao": "Novo impedimento realizado em 02/12/2026"
+    "situacao": "Em validação",
+    "observacao": "Plano de trabalho pronto, ofício para validação pronto"
   },
   {
     "vereador": "JOAQUIM CALDAS",
@@ -1453,7 +1453,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Em 04/12/2026 retornou para a FMS"
+    "observacao": "Em 04/12/2026 retornou para a FMS. Ofício para validação pronto."
   },
   {
     "vereador": "LEONDIDAS JÚNIOR",
