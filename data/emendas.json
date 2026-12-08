@@ -77,7 +77,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Em 16/11/2026 foi enviado para FMS. Processo está em análise técnica na DRCAA e na DAB."
+    "observacao": "Em 16/11/2026 foi enviado para FMS. Processo está em análise técnica na DRCAA e na DAB.  AGUARDANDO MANIFESTAÇÃO DA PROCURADORA GERAL DO MUNICÍPIO"
   },
   {
     "vereador": "ALUÍSIO SAMPAIO",
@@ -220,8 +220,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "Em 04/12/2026 enviado para AJU e DCP"
+    "situacao": "Validada",
+    "observacao": "Em 04/12/2026 enviado para AJU e DCP.  AGUARDANDO MANIFESTAÇÃO DA PROCURADORA GERAL DO MUNICÍPIO"
   },
   {
     "vereador": "BRUNO VILARINHO",
@@ -236,8 +236,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "Em 04/12/2026 enviado para AJU e DCP"
+    "situacao": "Validada",
+    "observacao": "Em 04/12/2026 enviado para AJU e DCP. AGUARDANDO MANIFESTAÇÃO DA PROCURADORA GERAL DO MUNICÍPIO"
   },
   {
     "vereador": "BRUNO VILARINHO",
@@ -317,7 +317,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Em 11/11/2026 enviado para a entidade para ajustes nos Plano de Trabalho. Prazo 15 dias. Entidade atualizou o plano em 04/12/2026."
+    "observacao": "AGUARDANDO ALTERAÇÕES DO PLANO DE TRABALHO PELA OSC"
   },
   {
     "vereador": "CARLOS RIBEIRO",
@@ -349,7 +349,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Em 11/11/2026 enviado para a entidade para ajustes nos Plano de Trabalho. Prazo 15 dias.  Entidade atualizou o plano em 04/12/2026."
+    "observacao": "AGUARDANDO ALTERAÇÕES DO PLANO DE TRABALHO PELA OSC"
   },
   {
     "vereador": "CARPEJANNE GOMES",
@@ -413,7 +413,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Em 18/11/2026 assessoria jurídica emitiu um novo parecer. Em 19/11/2026 foi enviado ofício para a entidade adequar seu plano de trabalho de acordo com as recomendações da assessoria jurídica. ALTERAÇÕES FORAM ENVIADA PELA CLÍNICA EM 02/12/2026"
+    "observacao": "Em 04/12/2026 enviado para AJU e DCP. AGUARDANDO MANIFESTAÇÃO DA PROCURADORA GERAL DO MUNICÍPIO"
   },
   {
     "vereador": "DANIEL CARVALHO",
@@ -493,7 +493,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Processo foi enviado para a FMS em 17/11/2026. Está em análise técnica. Enviado para a DRCAA E DAB"
+    "observacao": "Processo foi enviado para a FMS em 17/11/2026. Está em análise técnica.  AGUARDANDO MANIFESTAÇÃO DA PROCURADORA GERAL DO MUNICÍPIO"
   },
   {
     "vereador": "DEOLINDO MOURA",
@@ -541,7 +541,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Em 04/12/2026 enviado para AJU e DCP"
+    "observacao": "Em 04/12/2026 enviado para AJU e DCP. AGUARDANDO MANIFESTAÇÃO DA PROCURADORA GERAL DO MUNICÍPIO"
   },
   {
     "vereador": "EDILBERTO BORGES",
@@ -669,7 +669,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Processo chegou na FMS em 09/11/2026 com novo plano de trabalho. Enviado para a SEMPLAN em 11/10/2026. Em 12/11/2026 A SEMPLAN enviou Ofício para Vereadora. Em 17/11/2026 foi renviado para a FMS. Processo está na DRCAA para análise técnica."
+    "observacao": "PROCESSO ESTÁ NA  GERCAA-DRCAA-FMS AGUARDANDO MANIFESTAÇÃO DA PROCURADORA GERAL DO MUNICÍPIO"
   },
   {
     "vereador": "ELZUILA CALISTO",
@@ -685,7 +685,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Em 09/11/2026 foi enviado para a FMS. Foi enviado em 13/11/2026 para emissão de parecer técnico. Está na Drcaa e DAB."
+    "observacao": "Em 09/11/2026 foi enviado para a FMS. Foi enviado em 13/11/2026 para emissão de parecer técnico. Está na Drcaa e DAB. AGUARDANDO MANIFESTAÇÃO DA PROCURADORA GERAL DO MUNICÍPIO"
   },
   {
     "vereador": "ELZUILA CALISTO",
@@ -748,7 +748,7 @@
     "valorEmpenhado": 500000.0,
     "valorPago": 500000.0,
     "percentualPago": 100.0,
-    "situacao": "Em execução",
+    "situacao": "Executada",
     "observacao": "Emenda paga em sua totalidade. 2ª Parcela paga em 08/09/2026. Aguardando Prestação de Contas 1 (00045.020196/2026-57) EM 23/11/2026 CMA ENVIOU OFÍCIO PARA CGM PARA ANÁLISE FINANCEIRA .Prestação de Cotas 2: 00045.038205/2026-75: EM 23/11/2026 CMA ENVIOU OFÍCIO PARA CGM PARA ANÁLISE FINANCEIRA .  3° Prestação de contas: *00045.066087/2026-78* Chegou na FMS em 10/11/2026. Foi enviada para análise do gestor em 12/11/2026."
   },
   {
@@ -829,7 +829,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Em 16/11/2026 foi enviado para FMS para análise técnica.Em 24/11/2026 enviado para OSC para ajustes. AJUSTES ENVIADOS EM 02/12/2026"
+    "observacao": "Em 16/11/2026 foi enviado para FMS para análise técnica.Em 24/11/2026 enviado para OSC para ajustes.  AGUARDANDO MANIFESTAÇÃO DA CLÍNICA BATISTA"
   },
   {
     "vereador": "ENZO SAMUEL",
@@ -908,7 +908,7 @@
     "valorEmpenhado": 500000.0,
     "valorPago": 500000.0,
     "percentualPago": 100.0,
-    "situacao": "Em execução",
+    "situacao": "Executada",
     "observacao": ". Prestação de Contas 1: 00045.020191/2026-95 ENVIADO PARA CGM EM 04/11/2026  PARA REANÁLISE, EM 18/11/2026 A CGM DETECTOU ausência de informações referentes às providências tomadas quanto à divergência de valor pago e devido da NF 16/U, já apontada no Despacho 630/2026 - PCONT-CGM . Prestação de Contas 2: 00045.048037/2026-03 CGM EMITIU PARECER FAVORÁVEL SEM RESSALVAS EM 18/11/2026 ENVIAR PARA GAB-PRES PARA HOMOLOGAÇÃO. 3ª PRESTAÇÃO DE CONTAS(00045.067023/2026-26) : EM 23/11/2026 PRESTAÇÃO DE CONTAS SERÁ DEVOLVIDA PARA A OSC PARA AJUSTES."
   },
   {
@@ -973,7 +973,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Impedimento Técnico",
-    "observacao": "IMPEDIMENTO TÉCNICO EM 30/11/2026, LICITAÇÃO FRACASSOU"
+    "observacao": "IMPEDIMENTO TÉCNICO EM 30/11/2026, LICITAÇÃO FRACASSOU. AGUARDANDO TROCA DE OBJETO PELA VEREADORA"
   },
   {
     "vereador": "FERNANDA GOMES",
@@ -989,7 +989,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Enviado para a FMS em 23/11/2026 para análise técnica.Em 24/11/2026 enviado para a OSC para ajustes. AJUSTES ENVIADOS EM 02/12/2026."
+    "observacao": "Enviado para a FMS em 23/11/2026 para análise técnica.Em 24/11/2026 enviado para a OSC para ajustes.  AGUARDANDO AJUSTES A SEREM ENVIADOS PELA CLÍNICA BATISTA"
   },
   {
     "vereador": "FERNANDO LIMA",
@@ -1005,7 +1005,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Em 11/11/2026 enviado para a entidade para ajustes nos Plano de Trabalho. Prazo 15 dias. ENTIDADE ATUALIZOU O PLANO EM 04/12/2026."
+    "observacao": "AGUARDANDO AJUSTES NO PLANO DE TRABALHO PELA OSC"
   },
   {
     "vereador": "GUSTAVO CARVALHO",
@@ -1037,7 +1037,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "NOVO PLANO ANEXADO EM 04/12/2026"
+    "observacao": "NOVO PLANO ANEXADO EM 04/12/2026. AGUARDANDO MANIFESTAÇÃO DA CONTROLADORA GERAL DO MUNICÍPIO"
   },
   {
     "vereador": "ISMAEL SILVA",
@@ -1085,7 +1085,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Emenda validada em 03/12/2026 e enviado para GEA solicitar empenho"
+    "observacao": "Emenda validada em 03/12/2026 e enviado para GEA solicitar empenho. GEPLAN REALIZARÁ ALTERAÇÃO ORÇAMENTÁRIA"
   },
   {
     "vereador": "ISMAEL SILVA",
@@ -1101,7 +1101,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "ENTIDADE ENVIOU NOVO PLANO EM 04/12/2026"
+    "observacao": "ENTIDADE ENVIOU NOVO PLANO EM 04/12/2026. EM ANÁLISE, AGUARDANDO MANIFESTAÇÃO DA CONTROLADORA GERAL DO MUNICÍPIO"
   },
   {
     "vereador": "ISMAEL SILVA",
@@ -1223,7 +1223,7 @@
     "projeto": "Implementação de AÇÕES de EDUCAÇÃO permanente no âmbito da assistência à saúde da FMS.  execução de ações de promoção da saúde e prevenção de agravos voltadas a crianças e suas famílias, com foco na melhoria da qualidade de vida e no desenvolvimento integral. A iniciativa busca enfrentar problemas como desnutrição e obesidade infantil, vulnerabilidade social, exposição à violência e dificuldades no acompanhamento de crianças com Transtorno do Espectro Autista (TEA",
     "diretoria": "DAB",
     "tipo": "INDIRETA",
-    "beneficiario": "Associação de Apoio Assistencial, Cultural e Educacional Maria do Amparo - AACEMA",
+    "beneficiario": "Associação de Apoio Assistencial, Cultural e Educacional Maria do Amparo-AACEMA",
     "valor": 917728.09,
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
@@ -1239,7 +1239,7 @@
     "projeto": "Implementação de AÇÕES de EDUCAÇÃO permanente no âmbito da assistência à saúde da FMS. Oferecer através do PROJETO GIRASSOL AZUL atendimento especializado a crianças e adolescentes com Transtorno do Espectro Autista (TEA",
     "diretoria": "DAE",
     "tipo": "INDIRETA",
-    "beneficiario": "Associação de Apoio Assistencial, Cultural e Educacional Maria do Amparo - AACEMA",
+    "beneficiario": "Associação de Apoio Assistencial, Cultural e Educacional Maria do Amparo-AACEMA",
     "valor": 1000000.0,
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
@@ -1292,7 +1292,7 @@
     "valorEmpenhado": 610000.0,
     "valorPago": 610000.0,
     "percentualPago": 100.0,
-    "situacao": "Em execução",
+    "situacao": "Executada",
     "observacao": "PRESTAÇÃO DE CONTAS 1 (00045.016593/2026-47) enviado para CGM em 04/11/2026 CGM reiterou parecer favorável. Processo enviado para GAB-PRES-FMS para homologação.. PRESTAÇÃO DE CONTAS 2:00045.034987/2026-49  Presidência emitiu decsão administrativa: \" APROVAR a Prestação de Contas Parcial nº 2 do Termo de Fomento nº 04/2025, apresentada pela Clínica Batista “Peggy Pemble”, relativa à segunda parcela de R$ 188.970,00 (cento e oitenta e oito mil, novecentos e setenta reais), acolhendo as manifestações técnica e financeira e os esclarecimentos constantes dos documentos acima identificados.\"  CMA deve dá ciência à OSC. PRESTAÇÃO DE CONTAS 3(00046.002663/2024-44) : EM 23/11/2026 PARECER DE CONFORMIDADE ENVIADO PARA O GESTOR DO TERMO."
   },
   {
@@ -1324,8 +1324,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "Plano de trabalho pronto, ofício para validação pronto"
+    "situacao": "Validada",
+    "observacao": "Em 07/12/2026 envido para DAE pedir empenhos. GEPLAN REALIZARÁ ALTERAÇÃO ORÇAMENTÁRIA"
   },
   {
     "vereador": "JOAQUIM CALDAS",
@@ -1340,8 +1340,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "Plano de trabalho pronto, ofício para validação pronto"
+    "situacao": "Validada",
+    "observacao": "Em 07/12/2026 envido para DAE pedir empenhos. SOLICITAÇÃO DE APOSTILAMENTO REALIZADA. GEPLAN REALIZARÁ ALTERAÇÃO ORÇAMENTÁRIA"
   },
   {
     "vereador": "JOAQUIM CALDAS",
@@ -1452,8 +1452,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "Em 04/12/2026 retornou para a FMS. Ofício para validação pronto."
+    "situacao": "Validada",
+    "observacao": "Emenda validada em 07/12/2026. Está na DCP e AJU. AGUARDANDO MANIFESTAÇÃO DA CONTROLADORA GERAL DO MUNICÍPIO"
   },
   {
     "vereador": "LEONDIDAS JÚNIOR",
@@ -1488,7 +1488,7 @@
     "observacao": "Em processo de licitação (00045.027890/2026-93 em 02/12/2026 foi publicado aviso de contratação direta DATA DA SESSÃO: De 09/12/2026 HORÁRIO DA FASE DE LANCES: Das 08h até 14h"
   },
   {
-    "vereador": "LEONIDAS JÚNIOR",
+    "vereador": "LEONDIDAS JÚNIOR",
     "ano": 2027,
     "processo": "SEM PROCESSO",
     "emenda": "3/2027",
@@ -1549,7 +1549,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Impedimento Técnico",
-    "observacao": "Em 25/11/2026 a pedido da vereadora"
+    "observacao": "Em 25/11/2026 a pedido da vereadora. NÃO RETORNOU ATÉ O MOMENTO"
   },
   {
     "vereador": "LUCY SOARES",
@@ -1570,7 +1570,7 @@
   {
     "vereador": "LUIS ANDRÉ",
     "ano": 2025,
-    "processo": "Pago em sua totalidade. Aguardando 3ª Prestação de Contas. Prestação de contas 1: 00045.016592/2026-74 enviado para CGM em 04/11/2026.  REITEROU PARECER FAVORÁVEL, ENVIAR PARA GAB-PRES-FMS PARA HOMOLOGAÇÃO.Prestação de Contas 2: 00045.034980/2026-44 enviado para a CGM em 05/11/2026.  REITEROU PARECER FAVORÁVEL, ENVIAR PARA GAB-PRES-FMS PARA HOMOLOGAÇÃO.PRESTAÇÃO DE CONTAS 3( 00045.067647/2026-56):EM 23/11/2026 ENVIADO PARA O GESTOR PARA ANÁLISE.",
+    "processo": "00046.002641/2024-56",
     "emenda": "6/2025",
     "projeto": "Realização de mutirões de consultas para redução de fila de espera de regulação pela FMS: Oftalmologia, Ortopedia e taumatologia, Cardiologia e Neuro. ATENDIMENTO E OFERTA DE CUIDADOS INTEGRADOS (OCI)  EM OFTALMOLOGIA, CARDIOLOGIA E ORTOPEDIA.",
     "diretoria": "DRCAA",
@@ -1580,7 +1580,7 @@
     "valorEmpenhado": 1334000.0,
     "valorPago": 1334000.0,
     "percentualPago": 100.0,
-    "situacao": "Em execução",
+    "situacao": "Executada",
     "observacao": "Pago em sua totalidade. Aguardando 3ª Prestação de Contas. Prestação de contas 1: 00045.016592/2026-74 enviado para CGM em 04/11/2026.  REITEROU PARECER FAVORÁVEL, ENVIAR PARA GAB-PRES-FMS PARA HOMOLOGAÇÃO.Prestação de Contas 2: 00045.034980/2026-44 enviado para a CGM em 05/11/2026.  REITEROU PARECER FAVORÁVEL, ENVIAR PARA GAB-PRES-FMS PARA HOMOLOGAÇÃO.PRESTAÇÃO DE CONTAS 3: ESTÁ EM ANÁLISE DE CONFORMIDADE"
   },
   {
@@ -1597,7 +1597,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "HÁ MANIFESTAÇÃO JURÍDICA PROCESSO ESTÁ NA GISAB E DPLAN. processo enviado para clinica batista para ajustes. AJUSTES ENVIADOS EM 02/12/2026."
+    "observacao": "ESTÁ NA DCP E AJU. AGUARDANDO MANIFESTAÇÃO DA CONTROLADORA GERAL DO MUNICÍPIO"
   },
   {
     "vereador": "LUIS LOBÃO",
@@ -1965,7 +1965,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Ofício enviado para OSC em 11/11/2026 para ajustes. Prazo 15 dias."
+    "observacao": "AGUARDANDO MANIFESTAÇÃO DA PROCURADORA GERAL DO MUNICÍPIO"
   },
   {
     "vereador": "SAMUEL ALENCAR",
@@ -2141,7 +2141,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "OFICIO ENVIADO PARA CLINICA BATISTA PARA AJUSTES"
+    "observacao": "ESTÁ NA AJU E DCP. AGUARDANDO MANIFESTAÇÃO DA PROCURADORA GERAL DO MUNICÍPIO"
   },
   {
     "vereador": "VALDEMIR VIRGINO",
@@ -2237,7 +2237,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Em 04/12/2026 enviado para AJU e GISAB com parecer técnico."
+    "observacao": "OSC DEVOLVEU O PLANO COM AJUSTES AGUARDANDO MANIFESTAÇÃO DA PROCURADORA GERAL DO MUNCÍPIO"
   },
   {
     "vereador": "VENANCIO",
@@ -2253,7 +2253,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Enviado para FMS em 22/10/2026.Em 23/11/2026 foi enviado Ofício para entidade para ajustes no Plano de Trabalho. Entidade possui 15 dias para ajustes."
+    "observacao": "Enviado para FMS em 22/10/2026.Em 23/11/2026 foi enviado Ofício para entidade para ajustes no Plano de Trabalho. ENTIDADE RESPONDEU. AGUARDANDO MANIFESTAÇÃO DA CONTROLADORA GERAL DO MUNICÍPIO"
   },
   {
     "vereador": "VENANCIO",
@@ -2269,7 +2269,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Enviado para FMS em 12/11/2026. Está na DRCAA desde o dia 13/11/2026 para emissão de parecer técnico"
+    "observacao": "Enviado para FMS em 12/11/2026. Está na DRCAA desde o dia 13/11/2026 para emissão de parecer técnico. AGUARDANDO MANIFESTAÇÃO DA CONTROLADORA GERAL DO MUNICÍPIO"
   },
   {
     "vereador": "VENANCIO",
