@@ -76,8 +76,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "Em 16/11/2026 foi enviado para FMS. Processo está em análise técnica na DRCAA e na DAB.  AGUARDANDO MANIFESTAÇÃO DA PROCURADORA GERAL DO MUNICÍPIO"
+    "situacao": "Impedimento Técnico",
+    "observacao": "Impedida em 11/12/2026."
   },
   {
     "vereador": "ALUÍSIO SAMPAIO",
@@ -125,7 +125,7 @@
     "valorPago": 0.0,
     "percentualPago": 0.0,
     "situacao": "Em execução",
-    "observacao": "Processo da licitação: 00045.023247/2026-33 EDITAL DE PREGÃO ELETRÔNICO Nº 144/2026 (equipamentos hospitalares): SITUAÇÃO: EM 03/12/2026 , Relatório DO AGENTE DE CONTRATAÇÃO (17617177). Processo de Licitação: 00045.056673/2025-22 ASSINATURA DA ATA DE REGISTRO DE PREÇOS Nº 00069/2026 - PREGÃO ELETRÔNICO Nº 78/2026 EM 12/11/2026 Nota de Empenho 7114/2026 (17316114), Nota de Empenho 7204/2026 (17385272) e Nota de Empenho 7205/2026 (17385431) foram assinados e enviados para as empresas."
+    "observacao": "Processo da licitação: 00045.023247/2026-33 EDITAL DE PREGÃO ELETRÔNICO Nº 144/2026 (equipamentos hospitalares): SITUAÇÃO: EM 03/12/2026 , AO GAB-PRES PARA ADJUDICAR e homologar os itens : 1 à 15. ressaltamos que item 14 foi deserto.. Processo de Licitação: 00045.056673/2025-22 ASSINATURA DA ATA DE REGISTRO DE PREÇOS Nº 00069/2026 - PREGÃO ELETRÔNICO Nº 78/2026 EM 12/11/2026 Nota de Empenho 7114/2026 (17316114), Nota de Empenho 7204/2026 (17385272) e Nota de Empenho 7205/2026 (17385431) foram assinados e enviados para as empresas."
   },
   {
     "vereador": "ANA FIDELIS",
@@ -220,8 +220,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Validada",
-    "observacao": "Em 04/12/2026 enviado para AJU e DCP.  AGUARDANDO MANIFESTAÇÃO DA PROCURADORA GERAL DO MUNICÍPIO"
+    "situacao": "Em execução",
+    "observacao": "TERMO DE FOMENTO 02/2026 ASSINADO EM 11/12/2026"
   },
   {
     "vereador": "BRUNO VILARINHO",
@@ -237,7 +237,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Em 04/12/2026 enviado para AJU e DCP. AGUARDANDO MANIFESTAÇÃO DA PROCURADORA GERAL DO MUNICÍPIO"
+    "observacao": "AGUARDANDO A ASSINATURA  DO TERMO DE FOMENTO 03/2026."
   },
   {
     "vereador": "BRUNO VILARINHO",
@@ -317,7 +317,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "AGUARDANDO ALTERAÇÕES DO PLANO DE TRABALHO PELA OSC"
+    "observacao": "AGUARDANDO PLANO DE TRABALHO DA OSC"
   },
   {
     "vereador": "CARLOS RIBEIRO",
@@ -349,7 +349,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "AGUARDANDO ALTERAÇÕES DO PLANO DE TRABALHO PELA OSC"
+    "observacao": "AGUARDANDO PLANO DE TRABALHO DA OSC"
   },
   {
     "vereador": "CARPEJANNE GOMES",
@@ -413,7 +413,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Em 04/12/2026 enviado para AJU e DCP. AGUARDANDO MANIFESTAÇÃO DA PROCURADORA GERAL DO MUNICÍPIO"
+    "observacao": "AGUARDANDO A ASSINATURA DA PRESIDENTE DO CONVÊNIO 08/2026"
   },
   {
     "vereador": "DANIEL CARVALHO",
@@ -492,8 +492,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "Processo foi enviado para a FMS em 17/11/2026. Está em análise técnica.  AGUARDANDO MANIFESTAÇÃO DA PROCURADORA GERAL DO MUNICÍPIO"
+    "situacao": "Impedimento Técnico",
+    "observacao": "Impedimento técnico em 11/12/2026"
   },
   {
     "vereador": "DEOLINDO MOURA",
@@ -541,7 +541,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Em 04/12/2026 enviado para AJU e DCP. AGUARDANDO MANIFESTAÇÃO DA PROCURADORA GERAL DO MUNICÍPIO"
+    "observacao": "EM 11/12/2026 MINUTA DE CONVENIO ENVIADA PARA CLINICA BATISTA"
   },
   {
     "vereador": "EDILBERTO BORGES",
@@ -573,7 +573,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Em 09/12/2026 retornou para a FMS"
+    "observacao": "Em 09/12/2026 retornou para a FMS. CONTUDO VEIO SEM O CADASTRO DA SEMPLAN."
   },
   {
     "vereador": "EDUARDO DRAGA ALANA",
@@ -653,7 +653,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Em 09/12/2026 retornou para a FMS"
+    "observacao": "RETORNOU PARA A FMS EM 11/12/2026"
   },
   {
     "vereador": "ELZUILA CALISTO",
@@ -668,8 +668,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "PROCESSO ESTÁ NA  GERCAA-DRCAA-FMS AGUARDANDO MANIFESTAÇÃO DA PROCURADORA GERAL DO MUNICÍPIO"
+    "situacao": "Impedimento Técnico",
+    "observacao": "EMENDA IMPEDIDA EM 10/12/2026"
   },
   {
     "vereador": "ELZUILA CALISTO",
@@ -684,8 +684,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "Em 09/11/2026 foi enviado para a FMS. Foi enviado em 13/11/2026 para emissão de parecer técnico. Está na Drcaa e DAB. AGUARDANDO MANIFESTAÇÃO DA PROCURADORA GERAL DO MUNICÍPIO"
+    "situacao": "Impedimento Técnico",
+    "observacao": "EMENDA IMPEDIDA EM 10/12/2026"
   },
   {
     "vereador": "ELZUILA CALISTO",
@@ -829,7 +829,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Em 16/11/2026 foi enviado para FMS para análise técnica.Em 24/11/2026 enviado para OSC para ajustes.  AGUARDANDO MANIFESTAÇÃO DA CLÍNICA BATISTA"
+    "observacao": "CLINICA BATISTA DEVOLVEU EM 09/12/2026 CONTUDO HÁ INCONSISTÊNCIAS NO PLANO, A EXEMPLO O PLANO CITA 4 ESCOLAS E SÓ LISTA 3"
   },
   {
     "vereador": "ENZO SAMUEL",
@@ -989,7 +989,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Enviado para a FMS em 23/11/2026 para análise técnica.Em 24/11/2026 enviado para a OSC para ajustes.  AGUARDANDO AJUSTES A SEREM ENVIADOS PELA CLÍNICA BATISTA"
+    "observacao": "HÁ INCONSISTÊNCIAS NO PLANO DE TRABALHO CLINICA FOI INFORMADA ATRAVÉS DE E-MAIL EM 11/12/2026"
   },
   {
     "vereador": "FERNANDO LIMA",
@@ -1005,7 +1005,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "AGUARDANDO AJUSTES NO PLANO DE TRABALHO PELA OSC"
+    "observacao": "AGUARDANDO AJUSTES PELA OSC"
   },
   {
     "vereador": "GUSTAVO CARVALHO",
@@ -1085,7 +1085,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Emenda validada em 03/12/2026 e enviado para GEA solicitar empenho. GEPLAN REALIZARÁ ALTERAÇÃO ORÇAMENTÁRIA"
+    "observacao": "EM 11/12/2026 ENVIADO PARA ORC-SEPLAG-SEMPLAN, Remetem-se os autos para manifestação quanto à (Solicitação de Cotas e Descontingenciamento 17705764), referente à Emenda Parlamentar nº (7/2026), de autoria do(a) Vereador(a) (Ismael Silva)"
   },
   {
     "vereador": "ISMAEL SILVA",
@@ -1101,7 +1101,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "ENTIDADE ENVIOU NOVO PLANO EM 04/12/2026. EM ANÁLISE, AGUARDANDO MANIFESTAÇÃO DA CONTROLADORA GERAL DO MUNICÍPIO"
+    "observacao": "EM 10/12/2026 FOI ENVIADO PARECER TÉCNICO PARA A ENTIDADE PARA AJUSTES"
   },
   {
     "vereador": "ISMAEL SILVA",
@@ -1149,7 +1149,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Enviado em 23/11/2026 para OSC para ajsutes. Prazo 15 dias. ATÉ O MOMENTO SEM RESPOSTA"
+    "observacao": "ENTIDADE ANEXOU NOVO PLANO EM 11/12/2026 COM INCONSISTÊNCIAS AGUARDANDO UM NOVO PLANO"
   },
   {
     "vereador": "JAMES GUERRA",
@@ -1229,7 +1229,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Aguardando resposta dos ajustes pela OSC"
+    "observacao": "EM 11/12/2026 A ENTIDADE ANEXOU UM NOVO PLANO CONTUDO APRESENTA INCONSISTÊNCIAS. AGUARDANDO UM NOVO PLANO"
   },
   {
     "vereador": "JOÃO PEREIRA",
@@ -1325,7 +1325,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Em 09/12/2026 foi solicitado pela DAF empenho e cotas orçamentárias."
+    "observacao": "EM 11/12/2026 ORC-SEPLAG-SEMPLAN, ENVIADA PARA Remetem-se os autos para manifestação quanto à Solicitação de Cotas e Descontingenciamento nº (17706035), referente à Emenda Parlamentar nº (1/2026), de autoria do(a) Vereador(a) (Joaquim Caldas)"
   },
   {
     "vereador": "JOAQUIM CALDAS",
@@ -1341,7 +1341,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Em 07/12/2026 envido para DAE pedir empenhos. SOLICITAÇÃO DE APOSTILAMENTO REALIZADA. GEPLAN REALIZARÁ ALTERAÇÃO ORÇAMENTÁRIA"
+    "observacao": "EM 11/12/2026 À GIO-SEMA,\n\nEncaminha-se, em anexo, a Portaria 0970/2026 (17683910) para publicação no Diário Oficial do Município de Teresina."
   },
   {
     "vereador": "JOAQUIM CALDAS",
@@ -1453,7 +1453,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Emenda validada em 07/12/2026. Está na DCP e AJU. AGUARDANDO MANIFESTAÇÃO DA CONTROLADORA GERAL DO MUNICÍPIO"
+    "observacao": "EM 11/12/2026 AGUARDANDO ASSINATURA DO CONVENIO"
   },
   {
     "vereador": "LEONDIDAS JÚNIOR",
@@ -1485,7 +1485,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Em processo de licitação (00045.027890/2026-93 em 02/12/2026 foi publicado aviso de contratação direta DATA DA SESSÃO: De 09/12/2026 HORÁRIO DA FASE DE LANCES: Das 08h até 14h"
+    "observacao": "Em processo de licitação (00045.027890/2026-93 em 11/12/2026 APROVA-SE TECNICAMENTE A PROPOSTA APRESENTADA PELA EMPRESA RL COMÉRCIO E EQUIPAMENTOS LTDA., NO VALOR GLOBAL DE R$ 349.000,00 (TREZENTOS E QUARENTA E NOVE MIL REAIS), PARA O ITEM 01."
   },
   {
     "vereador": "LEONDIDAS JÚNIOR",
@@ -1549,7 +1549,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Em 09/12/2026 retornou para a FMS"
+    "observacao": "Em 09/12/2026 retornou para a FMS SEM CADASTRO DA SEMPLAN"
   },
   {
     "vereador": "LUCY SOARES",
@@ -1597,7 +1597,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "ESTÁ NA DCP E AJU. AGUARDANDO MANIFESTAÇÃO DA CONTROLADORA GERAL DO MUNICÍPIO"
+    "observacao": "AGUARDANDO MINUTA DO TERMO DE FOMENTO"
   },
   {
     "vereador": "LUIS LOBÃO",
@@ -1789,7 +1789,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Processo de licitação: 00045.073435/2026-47"
+    "observacao": "Processo de licitação: 00045.073435/2026-47: GAB-PRES  mandou para GSM: Restituam-se os autos ao setor demandante para que, considerando o valor global preliminarmente estimado de R$ 49.725,00, avalie a possibilidade de contratação direta por dispensa de licitação em razão do valor, nos termos do art. 75, inciso II, da Lei Federal nº 14.133/2021, observados os demais requisitos legais aplicáveis, promovendo, se for o caso, a adequação dos documentos que instruem o feito."
   },
   {
     "vereador": "PETRUS EVELYN",
@@ -1858,7 +1858,7 @@
   {
     "vereador": "RONCALLIN",
     "ano": 2026,
-    "processo": "Em",
+    "processo": "00046.009594/2025-17",
     "emenda": "6/2026",
     "projeto": "Projeto Visão Infantil e Saúde Integral: Diagnóstico Oftalmológico com Entrega de Óculos e Diagnóstico Ortopédico com Entrega de Órteses Ortopédicas, e Avaliações Multiprofissionais em Teresina/PI — ZONAS LESTE NORTE E RURAL",
     "diretoria": "DAB",
@@ -1869,7 +1869,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Em 09/12/2026 retornou para a FMS"
+    "observacao": "EM 11/12/2026 ENVIADO PARA DPLAN"
   },
   {
     "vereador": "RONCALLIN",
@@ -2141,7 +2141,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "ESTÁ NA AJU E DCP. AGUARDANDO MANIFESTAÇÃO DA PROCURADORA GERAL DO MUNICÍPIO"
+    "observacao": "AGUARDANDO DECISÃO ADMINSITRATIVA"
   },
   {
     "vereador": "VALDEMIR VIRGINO",
@@ -2252,8 +2252,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "Enviado para FMS em 22/10/2026.Em 23/11/2026 foi enviado Ofício para entidade para ajustes no Plano de Trabalho. ENTIDADE RESPONDEU. AGUARDANDO MANIFESTAÇÃO DA CONTROLADORA GERAL DO MUNICÍPIO"
+    "situacao": "Impedimento Técnico",
+    "observacao": "Em 11/12/2026 Emenda foi impedida"
   },
   {
     "vereador": "VENANCIO",
@@ -2268,8 +2268,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "Enviado para FMS em 12/11/2026. Está na DRCAA desde o dia 13/11/2026 para emissão de parecer técnico. AGUARDANDO MANIFESTAÇÃO DA CONTROLADORA GERAL DO MUNICÍPIO"
+    "situacao": "Impedimento Técnico",
+    "observacao": "Em 11/12/2026 Emenda foi impedida"
   },
   {
     "vereador": "VENANCIO",
