@@ -221,7 +221,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em execução",
-    "observacao": "TERMO DE FOMENTO 02/2026 ASSINADO EM 11/12/2026. Enviado para publicação em 14/12/2026"
+    "observacao": "EMPENHO 8181/2026 EMITIDO EM 16/12/2026"
   },
   {
     "vereador": "BRUNO VILARINHO",
@@ -236,8 +236,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Validada",
-    "observacao": "TERMO DE FOMENTO 03/2026 ASSINADO EM 11/12/2026. Enviado para publicação em 14/12/2026"
+    "situacao": "Em execução",
+    "observacao": "EMPENHO 8183/2026 EMITIDO EM 16/12/2026"
   },
   {
     "vereador": "BRUNO VILARINHO",
@@ -317,7 +317,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Validada em 15/12/2026"
+    "observacao": "Validada em 15/12/2026 AGUARDANDO DECISÃO ADMINISTRATIVA"
   },
   {
     "vereador": "CARLOS RIBEIRO",
@@ -349,7 +349,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Validada em 15/12/2026"
+    "observacao": "Validada em 15/12/2026 AGUARDANDO DECISÃO ADMINISTRATIVA"
   },
   {
     "vereador": "CARPEJANNE GOMES",
@@ -412,8 +412,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Validada",
-    "observacao": "Convênio assinado em 14/12/2026"
+    "situacao": "Solicitação de Cotas",
+    "observacao": "Convênio Publicado em 15/12/2026. Cotas solicitadas em 16/12/2026"
   },
   {
     "vereador": "DANIEL CARVALHO",
@@ -493,7 +493,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Voltou para a FMS em 15/12/2026"
+    "observacao": "Voltou para a FMS em 15/12/2026. Aguardando novo plano da FUNACI"
   },
   {
     "vereador": "DEOLINDO MOURA",
@@ -540,8 +540,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Validada",
-    "observacao": "Em 14/12/2026 a Presidente assinou o convênio"
+    "situacao": "Solicitação de Cotas",
+    "observacao": "Convênio Publicado em 15/12/2026. Cotas solicitadas em 16/12/2026"
   },
   {
     "vereador": "EDILBERTO BORGES",
@@ -572,8 +572,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "Em 14/12/2026 foi enviado e-mail para clínica batista  corrigir algumas informações"
+    "situacao": "Impedimento Técnico",
+    "observacao": "EMENDA ENCONTRA-SE COM IMPEDIMENTO TÉCNICO NO SECIEPI"
   },
   {
     "vereador": "EDUARDO DRAGA ALANA",
@@ -653,7 +653,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "RETORNOU PARA A FMS EM 11/12/2026"
+    "observacao": "RETORNOU PARA A FMS EM 11/12/2026.EMENDA EM ANÁLISE, FALTA PARECER TÉCNICO"
   },
   {
     "vereador": "ELZUILA CALISTO",
@@ -668,8 +668,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "Emenda retornou em 14/12/2026"
+    "situacao": "Validada",
+    "observacao": "Falta análise da DCP"
   },
   {
     "vereador": "ELZUILA CALISTO",
@@ -829,7 +829,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "CLINICA BATISTA DEVOLVEU EM 09/12/2026 CONTUDO HÁ INCONSISTÊNCIAS NO PLANO, A EXEMPLO O PLANO CITA 4 ESCOLAS E SÓ LISTA 3"
+    "observacao": "EMENDA EM ANÁLISE, FALTA PARECER TÉCNICO"
   },
   {
     "vereador": "ENZO SAMUEL",
@@ -989,7 +989,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "HÁ INCONSISTÊNCIAS NO PLANO DE TRABALHO CLINICA FOI INFORMADA ATRAVÉS DE E-MAIL EM 11/12/2026"
+    "observacao": "EMENDA EM ANÁLISE, FALTA PARECER TÉCNICO"
   },
   {
     "vereador": "FERNANDO LIMA",
@@ -1453,7 +1453,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "EM 11/12/2026 AGUARDANDO ASSINATURA DO CONVENIO PELA PRESIDENTE DA FMS"
+    "observacao": "CONVÊNIO ASSINADO EM 15/12/2026 FALTA INDICAÇÃO DE GESTOR PELA DAB"
   },
   {
     "vereador": "LEONDIDAS JÚNIOR",
@@ -1549,7 +1549,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "EM 14/12/2026 FOI ENVIADO E-MAIL PARA A ENTIADE CONSIDERANDO INCONSISTÊNCIAS NO PLANO DE TRABALHO"
+    "observacao": "Parecer técnico assinado em 15/12/2026. FALTA ASSINATURA DA GISAB"
   },
   {
     "vereador": "LUCY SOARES",
@@ -1597,7 +1597,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Convênio assinado em 14/12/2026"
+    "observacao": "Convênio assinado em 14/12/2026. ENVIADO PARA PUBLICAÇÃO"
   },
   {
     "vereador": "LUIS LOBÃO",
@@ -1869,7 +1869,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "EM 14/12/2026 FOI ENVIADO E-MAIL PARA A ENTIDADE CONSIDERANDO AS INCONSISTÊNCIAS APRESENTADAS NO PLANO"
+    "observacao": "EMENDA EM ANÁLISE, FALTA PARECER TÉCNICO"
   },
   {
     "vereador": "RONCALLIN",
@@ -2141,7 +2141,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "MINUTA DO CONVÊNIO PRODUZIDA EM 14/12/2026, HÁ UMA INCONSTÊNCIA NO PLANO DE TRABALHO, ESCOLA REPETIDA NO PLANO DE TRABALHO DO LEONDIDAS"
+    "observacao": "CONVÊNIO ASSINADO PELA CLINICA BATISTA EM 15/12/2026, FALTA ASSIANTURA DA PRESIDENTE"
   },
   {
     "vereador": "VALDEMIR VIRGINO",
