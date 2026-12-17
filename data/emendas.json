@@ -68,10 +68,10 @@
     "ano": 2026,
     "processo": "00046.009362/2025-73",
     "emenda": "1/2026",
-    "projeto": "Realização de mutirões de consultas para redução de fila de espera de regulação pela FMS: Oftalmologia, Ortopedia e taumatologia, Cardiologia e Neuro.O Mutirão de Glaucoma constitui iniciativa de caráter técnico, assistencial e humanitário voltada à promoção da saúde ocular, prevenção da cegueira evitável, identificação precoce, diagnóstico e tratamento das principais doenças oftalmológicas de maior prevalência e impacto funcional e social, com ênfase na patologia Glaucoma.  Mutirão de Glaucoma – Zona Norte",
+    "projeto": "Realização de mutirões de consultas para redução de fila de espera de regulação pela FMS: Oftalmologia, Ortopedia e traumatologia, Cardiologia e Neuro",
     "diretoria": "DRCAA",
     "tipo": "INDIRETA",
-    "beneficiario": "Associação Piauiense Desenvolver – APD",
+    "beneficiario": "Fundação Padre Antonio Dante Civiero – FUNACI",
     "valor": 1168000.0,
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
@@ -317,7 +317,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Validada em 15/12/2026 AGUARDANDO DECISÃO ADMINISTRATIVA"
+    "observacao": "Enviado para publicação em 17/12/2026"
   },
   {
     "vereador": "CARLOS RIBEIRO",
@@ -349,7 +349,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Validada em 15/12/2026 AGUARDANDO DECISÃO ADMINISTRATIVA"
+    "observacao": "Enviado para publicação em 17/12/2026"
   },
   {
     "vereador": "CARPEJANNE GOMES",
@@ -413,7 +413,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Solicitação de Cotas",
-    "observacao": "Convênio Publicado em 15/12/2026. Cotas solicitadas em 16/12/2026"
+    "observacao": "Convênio Publicado em 15/12/2026. Cotas solicitadas em 16/12/2026. AGUARDANDO DEVOLUÇÃO DA SEMPLAN"
   },
   {
     "vereador": "DANIEL CARVALHO",
@@ -653,7 +653,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "RETORNOU PARA A FMS EM 11/12/2026.EMENDA EM ANÁLISE, FALTA PARECER TÉCNICO"
+    "observacao": "RETORNOU PARA A FMS EM 11/12/2026.EMENDA EM ANÁLISE, FALTA PARECER TÉCNICO. OBJETO ESTÁ CADASTRADO ERRADO."
   },
   {
     "vereador": "ELZUILA CALISTO",
@@ -669,7 +669,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Falta análise da DCP"
+    "observacao": "Enviado para o GAB-PRES-FMS para emissão de decisão administrativa"
   },
   {
     "vereador": "ELZUILA CALISTO",
@@ -969,11 +969,11 @@
     "tipo": "DIRETA",
     "beneficiario": "FMS",
     "valor": 44394.92,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 40000.0,
     "valorPago": 0.0,
-    "percentualPago": 0,
-    "situacao": "Validada",
-    "observacao": "Emenda validada em 16/12/2026 e enviada para DAE solicitar empenho"
+    "percentualPago": 0.0,
+    "situacao": "Em execução",
+    "observacao": "Empenho 8215/2026 emitido em 17/12/2026"
   },
   {
     "vereador": "FERNANDA GOMES",
@@ -1005,7 +1005,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Aguardando decisão adminsitrativa"
+    "observacao": "Enviado para Publicação do Termo de Fomento"
   },
   {
     "vereador": "GUSTAVO CARVALHO",
@@ -1337,11 +1337,11 @@
     "tipo": "DIRETA",
     "beneficiario": "FMS",
     "valor": 757000.0,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 756997.78,
     "valorPago": 0.0,
-    "percentualPago": 0,
+    "percentualPago": 0.0,
     "situacao": "Em execução",
-    "observacao": "Cota autorizada em 15/12/2026 e extrato de apostilamento enviado para publicação"
+    "observacao": "Nota de Empenho 8219/2026 (17770540) R$398.550,00 e Nota de Empenho 8221/2026 (17770606) R$109.990,92, Nota de Empenho 8221/2026 (17770606) R$ 248.456,86"
   },
   {
     "vereador": "JOAQUIM CALDAS",
