@@ -217,9 +217,9 @@
     "tipo": "INDIRETA",
     "beneficiario": "Clínica Batista Peggy Pemble",
     "valor": 418000.0,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 418000.0,
     "valorPago": 0.0,
-    "percentualPago": 0,
+    "percentualPago": 0.0,
     "situacao": "Em execução",
     "observacao": "EMPENHO 8181/2026 EMITIDO EM 16/12/2026"
   },
@@ -233,9 +233,9 @@
     "tipo": "INDIRETA",
     "beneficiario": "Clínica Batista Peggy Pemble",
     "valor": 750000.0,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 750000.0,
     "valorPago": 0.0,
-    "percentualPago": 0,
+    "percentualPago": 0.0,
     "situacao": "Em execução",
     "observacao": "EMPENHO 8183/2026 EMITIDO EM 16/12/2026"
   },
@@ -487,7 +487,7 @@
     "projeto": "Realização de multirões de consultas para redução de fila de espera de regulação pela FMS: Oftalmologia, Ortopedia e taumatologia, Cardiologia e Neuro. PROJETO ORTOPEDIA FUNCIONAL - CUIDAR E REABILITAR",
     "diretoria": "DAE",
     "tipo": "INDIRETA",
-    "beneficiario": "FUNDAÇÃO PE. ANTONIO DANTE CIVIERO - FUNACI",
+    "beneficiario": "Fundação Padre Antonio Dante Civiero – FUNACI",
     "valor": 1168000.0,
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
@@ -676,16 +676,16 @@
     "ano": 2026,
     "processo": "00046.009463/2025-62",
     "emenda": "1/2026",
-    "projeto": "Realização de mutirões de consultas para redução de fila de espera de regulação pela FMS: Oftalmologia, Ortopedia e taumatologia, Cardiologia e Neuro. xecutar o Projeto Olhar Solidário, voltado à promoção da saúde visual, prevenção da cegueira evitável e mitigação dos impactos socioeconômicos decorrentes de vícios de refração e patologias oculares não diagnosticadas. A iniciativa será operacionalizada por meio da realização de 3 (três) mutirões descentralizados e itinerantes de atenção primária e secundária em saúde ocular no município de Teresina - PI, estrategicamente alocados para garantir o acesso equitativo de populações em situação de vulnerabilidade social.",
+    "projeto": "Realização de multirões de consultas para redução de fila de espera de regulação pela FMS: Oftalmologia, Ortopedia e taumatologia, Cardiologia e Neuro. PROJETO ORTOPEDIA FUNCIONAL - CUIDAR E REABILITAR",
     "diretoria": "DRCAA",
     "tipo": "INDIRETA",
-    "beneficiario": "Associação Piauiense Desenvolver – APD",
+    "beneficiario": "Fundação Padre Antonio Dante Civiero – FUNACI",
     "valor": 707000.0,
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Impedimento Técnico",
-    "observacao": "EMENDA IMPEDIDA EM 10/12/2026"
+    "situacao": "Em validação",
+    "observacao": "Em análise técnica. Funaci irá enviar um novo plano de trabalho"
   },
   {
     "vereador": "ELZUILA CALISTO",
@@ -788,32 +788,32 @@
     "ano": 2026,
     "processo": "00046.009479/2025-18",
     "emenda": "8/2026",
-    "projeto": "Realização de mutirões de consultas para redução de fila de espera de regulação pela FMS: Oftalmologia, Ortopedia e taumatologia, Cardiologia e Neuro. Realização de Mutirões. PROJETO REDE INTEGRAR 3",
+    "projeto": "Realização de mutirões de consultas para redução de fila de espera de regulação pela FMS: Oftalmologia, Ortopedia e taumatologia, Cardiologia e Neuro. Realização de Mutirões. PROJETO ACOLHER 3",
     "diretoria": "DRCAA",
     "tipo": "INDIRETA",
     "beneficiario": "Associação Brasileira de Pesquisa e Tratamentos Multidisciplinares da Paralisia Cerebral - Instituto Rizo Movement",
-    "valor": 503500.0,
+    "valor": 334000.0,
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Está na SEMPLAN",
-    "observacao": "Em 21/09/2026 Plano de trabalho inserido no SECIEPI. Processo devolvido para a SEMPLAN conforme orientação."
+    "situacao": "Em validação",
+    "observacao": "Enviado para a DRCAA em 16/12/2026"
   },
   {
     "vereador": "ENZO SAMUEL",
     "ano": 2026,
     "processo": "00046.009478/2025-45",
     "emenda": "7/2026",
-    "projeto": "Realização de mutirões de consultas para redução de fila de espera de regulação pela FMS: Oftalmologia, Ortopedia e taumatologia, Cardiologia e Neuro. Realização de Mutirões. PROJETO TRAGETÓRIAS VIVAS 2",
+    "projeto": "Realização de mutirões de consultas para redução de fila de espera de regulação pela FMS: Oftalmologia, Ortopedia e taumatologia, Cardiologia e Neuro. Realização de Mutirões. PROJETO  ACOLHER 3.0",
     "diretoria": "DRCAA",
     "tipo": "INDIRETA",
     "beneficiario": "Associação Brasileira de Pesquisa e Tratamentos Multidisciplinares da Paralisia Cerebral - Instituto Rizo Movement",
-    "valor": 503500.0,
+    "valor": 334000.0,
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Está na SEMPLAN",
-    "observacao": "Em 21/09/2026 Plano de trabalho inserido no SECIEPI. Processo devolvido para a SEMPLAN conforme orientação."
+    "situacao": "Em validação",
+    "observacao": "Enviado para a DRCAA em 16/12/2026"
   },
   {
     "vereador": "ENZO SAMUEL",
@@ -829,7 +829,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "EMENDA EM ANÁLISE, FALTA PARECER TÉCNICO"
+    "observacao": "Enviada para a SEMPLAN em 16/12/2026 para validação"
   },
   {
     "vereador": "ENZO SAMUEL",
@@ -957,7 +957,7 @@
     "valorPago": 569060.0,
     "percentualPago": 80.0,
     "situacao": "Em execução",
-    "observacao": "Pagamento da primeira parcela realizado em realizado em 07/10/2026. 1ª Prestação de Contas: 00045.065606/2026-67 Foi enviado para a Clínica em 12/11/2026 para ajustes. Pagamento da segunda parcela em: 13/11/2026."
+    "observacao": "Pagamento da primeira parcela realizado em realizado em 07/10/2026. 1ª Prestação de Contas: 00045.065606/2026-67 Foi enviado para a Clínica em 12/11/2026 para ajustes. Pagamento da segunda parcela em: 13/11/2026. Em 16/12/2026 foi solicitada a 3 parcela."
   },
   {
     "vereador": "FERNANDA GOMES",
@@ -972,15 +972,15 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Impedimento Técnico",
-    "observacao": "EMENDA RETORNOU EM 14/11/2026"
+    "situacao": "Validada",
+    "observacao": "Emenda validada em 16/12/2026 e enviada para DAE solicitar empenho"
   },
   {
     "vereador": "FERNANDA GOMES",
     "ano": 2026,
     "processo": "00046.009489/2025-39",
     "emenda": "8/2026",
-    "projeto": "Incremento MAC - Fortalecimento da Rede Própria da Atenção Especializada da FMS",
+    "projeto": "ncremento temporário MAC para Ações Qualitativas por Estabelecimentos Contratualizados/Conveniados. Projeto Visão Infantil e Saúde Integral: Diagnóstico Oftalmológico\ncom Entrega de Óculos e Diagnóstico Ortopédico com Entrega de\nÓrteses Ortopédicas, e Avaliações Multiprofissionais em\nTeresina/PI — ZONA SUL",
     "diretoria": "DAE",
     "tipo": "INDIRETA",
     "beneficiario": "Clínica Batista Peggy Pemble",
@@ -989,7 +989,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "EMENDA EM ANÁLISE, FALTA PARECER TÉCNICO"
+    "observacao": "Enviada para SEMPLAN em 16/12/2026 para validação"
   },
   {
     "vereador": "FERNANDO LIMA",
@@ -1005,7 +1005,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "AGUARDANDO COTAÇÕES DA ENTIDADE"
+    "observacao": "Aguardando decisão adminsitrativa"
   },
   {
     "vereador": "GUSTAVO CARVALHO",
@@ -1037,7 +1037,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Emenda retornou em 14/12/2026"
+    "observacao": "Emenda retornou em 14/12/2026. FUNACI irá produzir um novo plano"
   },
   {
     "vereador": "ISMAEL SILVA",
@@ -1149,7 +1149,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "ENTIDADE ANEXOU NOVO PLANO EM 11/12/2026 COM INCONSISTÊNCIAS AGUARDANDO UM NOVO PLANO. REUNIÃO COM ASSESSORES OCORRERÁ EM 15/12/2026."
+    "observacao": "ENTIDADE ANEXOU NOVO PLANO EM 11/12/2026 COM INCONSISTÊNCIAS AGUARDANDO UM NOVO PLANO. REUNIÃO COM ENTIDADE OCORREU EM 16/12/2026"
   },
   {
     "vereador": "JAMES GUERRA",
@@ -1340,8 +1340,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Validada",
-    "observacao": "EM 11/12/2026 À GIO-SEMA,\n\nEncaminha-se, em anexo, a Portaria 0970/2026 (17683910) para publicação no Diário Oficial do Município de Teresina."
+    "situacao": "Em execução",
+    "observacao": "Cota autorizada em 15/12/2026 e extrato de apostilamento enviado para publicação"
   },
   {
     "vereador": "JOAQUIM CALDAS",
@@ -1373,7 +1373,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Impedimento Técnico",
-    "observacao": "Enviado para a SEMPLAN em 10/09/2026 e concluído. OFICIO REENVIADO EM 14/12/2026"
+    "observacao": "Enviado para a SEMPLAN em 10/09/2026 e concluído. emenda impedida em 16/12/2026"
   },
   {
     "vereador": "JUCA ALVES",
@@ -1452,8 +1452,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Validada",
-    "observacao": "CONVÊNIO ASSINADO EM 15/12/2026 FALTA INDICAÇÃO DE GESTOR PELA DAB"
+    "situacao": "Solicitação de Cotas",
+    "observacao": "CONVÊNIO ASSINADO EM 15/12/2026 solicitação de cotas enviada em 16/12/2026"
   },
   {
     "vereador": "LEONDIDAS JÚNIOR",
@@ -1485,7 +1485,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Em processo de licitação (00045.027890/2026-93 em 11/12/2026 APROVA-SE TECNICAMENTE A PROPOSTA APRESENTADA PELA EMPRESA RL COMÉRCIO E EQUIPAMENTOS LTDA., NO VALOR GLOBAL DE R$ 349.000,00 (TREZENTOS E QUARENTA E NOVE MIL REAIS), PARA O ITEM 01. EMPRESA NÃO ESTÁ RESPONDENDO AO CONTATO"
+    "observacao": "Em 16/12/2026 contrato em produção"
   },
   {
     "vereador": "LEONDIDAS JÚNIOR",
@@ -1549,7 +1549,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Parecer técnico assinado em 15/12/2026. FALTA ASSINATURA DA GISAB"
+    "observacao": "Aguardando alteração da SEMPLAN"
   },
   {
     "vereador": "LUCY SOARES",
@@ -1596,8 +1596,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Validada",
-    "observacao": "Convênio assinado em 14/12/2026. ENVIADO PARA PUBLICAÇÃO"
+    "situacao": "Solicitação de Cotas",
+    "observacao": "Convenio publicado. Solicitação de cotas enviada em 16/12/2026"
   },
   {
     "vereador": "LUIS LOBÃO",
@@ -1789,7 +1789,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Processo de licitação: 00045.073435/2026-47: GAB-PRES  mandou para GSM: Restituam-se os autos ao setor demandante para que, considerando o valor global preliminarmente estimado de R$ 49.725,00, avalie a possibilidade de contratação direta por dispensa de licitação em razão do valor, nos termos do art. 75, inciso II, da Lei Federal nº 14.133/2021, observados os demais requisitos legais aplicáveis, promovendo, se for o caso, a adequação dos documentos que instruem o feito."
+    "observacao": "Processo de licitação: 00045.073435/2026-47: nota técnica sendo feita pelo DIRETORIA DE COMPRAS"
   },
   {
     "vereador": "PETRUS EVELYN",
@@ -1868,8 +1868,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "EMENDA EM ANÁLISE, FALTA PARECER TÉCNICO"
+    "situacao": "Impedimento Técnico",
+    "observacao": "NO SECIEPI CONSTA IMPEDIMENTO TECNICOEm atenção a Solicitação - GEPLAN-FMS (17706132) requisitando informações sobre a situação da proposta EP 6/2026 Roncallin, junto ao SECIEPI para fins análise técnica e posterior deliberação superior desta Fundação; informamos que a atualização foi feita posterior a inserção no plano de trabalho no SEI, o que justifica o não envio para análise de viabilidade técnica considerando que o sistema oficial de cadastro, ajustes e mudanças de status é feita no SECIEPI com análise do órgão gestor SEMPLAN e posterior envio para análise do órgão executor. Cabe ressaltar que faremos a análise da revisão, feita no SECIEPI, com envio a FMS em caso de conformidade."
   },
   {
     "vereador": "RONCALLIN",
@@ -2141,7 +2141,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "CONVÊNIO ASSINADO PELA CLINICA BATISTA EM 15/12/2026, FALTA ASSIANTURA DA PRESIDENTE"
+    "observacao": "CONVENIO ENVIADO PARA PUBLICAÇÃO EM 16/12/2026"
   },
   {
     "vereador": "VALDEMIR VIRGINO",
@@ -2231,7 +2231,7 @@
     "projeto": "Realização de multirões de consultas para redução de fila de espera de regulação pela FMS: Oftalmologia, Ortopedia e taumatologia, Cardiologia e Neuro",
     "diretoria": "DRCAA",
     "tipo": "INDIRETA",
-    "beneficiario": "Fundação Padre Antonio Dante Civiero – FUNAC",
+    "beneficiario": "Fundação Padre Antonio Dante Civiero – FUNACI",
     "valor": 501000.0,
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
@@ -2244,32 +2244,32 @@
     "ano": 2026,
     "processo": "00046.009615/2025-32",
     "emenda": "2/2026",
-    "projeto": "Realização de mutirões de consultas para redução de fila de espera de regulação pela FMS: Oftalmologia, Ortopedia e taumatologia, Cardiologia e Neuro. Projeto Mais Visão – Zona Norte.Execução do Projeto Mais Visão – Zona Norte, em Teresina–PI, voltado à ampliação do acesso à assistência oftalmológica, à prevenção da cegueira evitável e à correção de alterações visuais, com atendimento de até 250 beneficiários diretos. Serão ofertadas 250 consultas médicas especializadas em oftalmologia e 700 exames, sendo 250 mapeamentos de retina, 250 paquimetrias ultrassônicas e 200 tonometrias, além do fornecimento gratuito de 135 óculos de grau completos aos beneficiários com prescrição médica e enquadramento nos critérios de elegibilidade. A ação contemplará mobilização comunitária, acolhimento, cadastro, triagem, educação em saúde ocular e encaminhamento dos casos que necessitarem de continuidade assistencial na rede pública.",
+    "projeto": "Realização de multirões de consultas para redução de fila de espera de regulação pela FMS: Oftalmologia, Ortopedia e taumatologia, Cardiologia e Neuro.  PROJETO ORTOPEDIA FUNCIONAL - CUIDAR E REABILITAR",
     "diretoria": "DRCAA",
     "tipo": "INDIRETA",
-    "beneficiario": "Associação Piauiense Desenvolver – APD",
+    "beneficiario": "Fundação Padre Antonio Dante Civiero – FUNACI",
     "valor": 267000.0,
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Impedimento Técnico",
-    "observacao": "Em 11/12/2026 Emenda foi impedida"
+    "situacao": "Em validação",
+    "observacao": "Enviado para a FMS em 16/12/2026"
   },
   {
     "vereador": "VENANCIO",
     "ano": 2026,
     "processo": "00046.009621/2025-64",
     "emenda": "8/2026",
-    "projeto": "Realização de multirões de consultas para redução de fila de espera de regulação pela FMS: Oftalmologia, Ortopedia e taumatologia, Cardiologia e Neuro - Projeto Mais Visão – Zona Sul. Execução do Projeto Mais Visão – Zona Sul, em Teresina–PI, voltado à ampliação do acesso à assistência oftalmológica, à prevenção da cegueira evitável e à correção de alterações visuais, com atendimento de até 350 beneficiários diretos. Serão ofertadas 350 consultas médicas especializadas em oftalmologia e 980 exames, sendo 350 mapeamentos de retina, 350 paquimetrias ultrassônicas e 280 tonometrias, além do fornecimento gratuito de 185 óculos de grau completos aos beneficiários com prescrição médica e enquadramento nos critérios de elegibilidade. A ação contemplará mobilização comunitária, acolhimento, cadastro, triagem, educação em saúde ocular e encaminhamento dos casos que necessitarem de continuidade assistencial na rede pública.",
-    "diretoria": "DRCAA",
+    "projeto": "Implementação de AÇÕES de EDUCAÇÃO permanente no âmbito da assistência à saúde da FMS. Inteligência Artificial Aplicada à Saúde: Qualificação dos Profissionais para a Utilização Ética, Segura e Estratégica das Tecnologias de Inteligência Artificial nos Serviços de Saúde",
+    "diretoria": "DAB",
     "tipo": "INDIRETA",
-    "beneficiario": "Associação Piauiense Desenvolver – APD",
+    "beneficiario": "Associação de Apoio Assistencial, Cultural e Educacional Maria do Amparo-AACEMA",
     "valor": 400000.0,
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Impedimento Técnico",
-    "observacao": "Em 11/12/2026 Emenda foi impedida"
+    "situacao": "Em validação",
+    "observacao": "Em 17/12/2026 processo retornou para a FMS"
   },
   {
     "vereador": "VENANCIO",
@@ -2365,7 +2365,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Em 09/12/2026 retornou para a FMS"
+    "observacao": "16/12/2026 convênio enviado para assinatura do GAB-PRES-FMS"
   },
   {
     "vereador": "ZÉ FILHO",
@@ -2397,7 +2397,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Em 09/12/2026 retornou para a FMS"
+    "observacao": "Enviada para SEMPLAN para validação"
   },
   {
     "vereador": "ZÉ NETO",
