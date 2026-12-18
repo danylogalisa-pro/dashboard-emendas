@@ -409,11 +409,11 @@
     "tipo": "INDIRETA",
     "beneficiario": "Clínica Batista Peggy Pemble",
     "valor": 1168000.0,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 1168000.0,
     "valorPago": 0.0,
-    "percentualPago": 0,
-    "situacao": "Solicitação de Cotas",
-    "observacao": "Convênio Publicado em 15/12/2026. Cotas solicitadas em 16/12/2026. AGUARDANDO DEVOLUÇÃO DA SEMPLAN"
+    "percentualPago": 0.0,
+    "situacao": "Em execução",
+    "observacao": "Empenhado em 18/12/2026 Empenho 8234/2026"
   },
   {
     "vereador": "DANIEL CARVALHO",
@@ -540,8 +540,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Solicitação de Cotas",
-    "observacao": "Convênio Publicado em 15/12/2026. Cotas solicitadas em 16/12/2026"
+    "situacao": "Em execução",
+    "observacao": "Empenho emitido  8243/2026 em 18/12/2026"
   },
   {
     "vereador": "EDILBERTO BORGES",
@@ -565,15 +565,15 @@
     "processo": "00046.009455/2025-84",
     "emenda": "3/2026",
     "projeto": "Projeto Visão Infantil e Saúde Integral: Diagnóstico Oftalmológico com Entrega de Óculos e Diagnóstico Ortopédico com Entrega de Órteses Ortopédicas, e Avaliações Multiprofissionais em Teresina/PI — ZONA SUL",
-    "diretoria": "DRCAA",
+    "diretoria": "DAB",
     "tipo": "INDIRETA",
     "beneficiario": "Clínica Batista Peggy Pemble",
     "valor": 1168000.0,
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Impedimento Técnico",
-    "observacao": "EMENDA ENCONTRA-SE COM IMPEDIMENTO TÉCNICO NO SECIEPI"
+    "situacao": "Em validação",
+    "observacao": "Enviado para o GAB-PRES-FMS para assinatura do termo de fomento em 18/12/2026"
   },
   {
     "vereador": "EDUARDO DRAGA ALANA",
@@ -588,8 +588,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Está na SEMPLAN",
-    "observacao": "Em 21/09/2026 Plano de trabalho inserido no SECIEPI. Processo devolvido para a SEMPLAN conforme orientação."
+    "situacao": "Finalizada, não executada",
+    "observacao": "Em 21/09/2026 Plano de trabalho inserido no SECIEPI. Processo devolvido para a SEMPLAN conforme orientação. FInalizada pela SEMPLAN em 16/12/2026."
   },
   {
     "vereador": "EDUARDO DRAGA ALANA",
@@ -604,8 +604,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Está na SEMPLAN",
-    "observacao": "Em 21/09/2026 Plano de trabalho inserido no SECIEPI. Processo devolvido para a SEMPLAN conforme orientação."
+    "situacao": "Finalizada, não executada",
+    "observacao": "Em 21/09/2026 Plano de trabalho inserido no SECIEPI. Processo devolvido para a SEMPLAN conforme orientação. FInalizada pela SEMPLAN em 16/12/2026."
   },
   {
     "vereador": "EDUARDO DRAGA ALANA",
@@ -653,7 +653,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "RETORNOU PARA A FMS EM 11/12/2026.EMENDA EM ANÁLISE, FALTA PARECER TÉCNICO. OBJETO ESTÁ CADASTRADO ERRADO."
+    "observacao": "RETORNOU PARA A FMS EM 11/12/2026.EMENDA EM ANÁLISE, FALTA PARECER TÉCNICO. OBJETO ESTÁ CADASTRADO ERRADO. FOI ALTERADO O OBJETO EM 18/12/25026 CONTUDO CONTINUA ERRADO"
   },
   {
     "vereador": "ELZUILA CALISTO",
@@ -796,8 +796,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "Enviada para validação em 18/12/2026"
+    "situacao": "Validada",
+    "observacao": "Validada em 18/12/20265"
   },
   {
     "vereador": "ENZO SAMUEL",
@@ -812,8 +812,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "Enviada para validação em 18/12/2026"
+    "situacao": "Validada",
+    "observacao": "Validada em 18/12/20265"
   },
   {
     "vereador": "ENZO SAMUEL",
@@ -829,7 +829,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Enviada para a SEMPLAN em 16/12/2026 para validação"
+    "observacao": "Em 18/12/2026 enviado ao GAB-PRES-FMS PARA ASSINATURA"
   },
   {
     "vereador": "ENZO SAMUEL",
@@ -944,7 +944,7 @@
     "observacao": "pago 1 parcela em 24/11/2026"
   },
   {
-    "vereador": "FERNANDA GOMES",
+    "vereador": "Pagamento da primeira parcela realizado em realizado em 07/10/2026.Pagamento da segunda parcela em: 13/11/2026. 3 parcela paga em 17/12/2026.  . 1ª Prestação de Contas: 00045.065606/2026-67 está em análise na CMA.  2° prestação de contas: 00045.075056/2026-27 em análise pela CMA.",
     "ano": 2026,
     "processo": "00046.009487/2025-93",
     "emenda": "6/2026",
@@ -954,9 +954,9 @@
     "beneficiario": "Clínica Batista Peggy Pemble",
     "valor": 711325.0,
     "valorEmpenhado": 711325.0,
-    "valorPago": 569060.0,
-    "percentualPago": 80.0,
-    "situacao": "Em execução",
+    "valorPago": 711325.0,
+    "percentualPago": 100.0,
+    "situacao": "Finalizada",
     "observacao": "Pagamento da primeira parcela realizado em realizado em 07/10/2026. 1ª Prestação de Contas: 00045.065606/2026-67 Foi enviado para a Clínica em 12/11/2026 para ajustes. Pagamento da segunda parcela em: 13/11/2026. Em 16/12/2026 foi solicitada a 3 parcela."
   },
   {
@@ -988,8 +988,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "Enviada para SEMPLAN em 16/12/2026 para validação"
+    "situacao": "Validada",
+    "observacao": "Em 18/12/2026 foi enviada para publicação"
   },
   {
     "vereador": "FERNANDO LIMA",
@@ -1101,7 +1101,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "EM 10/12/2026 FOI ENVIADO PARECER TÉCNICO PARA A ENTIDADE PARA AJUSTES. EM 15/12/2026 OCORREU UMA REUNIÃO COM OS REPRESENTRA"
+    "observacao": "EM 10/12/2026 FOI ENVIADO PARECER TÉCNICO PARA A ENTIDADE PARA AJUSTES. EM 15/12/2026 OCORREU UMA REUNIÃO COM OS REPRESENTANTES. ATÉ O MOMENTO SEM RESPOSTA"
   },
   {
     "vereador": "ISMAEL SILVA",
@@ -1148,8 +1148,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "ENTIDADE ANEXOU NOVO PLANO EM 11/12/2026 COM INCONSISTÊNCIAS AGUARDANDO UM NOVO PLANO. REUNIÃO COM ENTIDADE OCORREU EM 16/12/2026"
+    "situacao": "Validada",
+    "observacao": "Enviada para validação em 18/12/2026"
   },
   {
     "vereador": "JAMES GUERRA",
@@ -1229,7 +1229,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "EM 11/12/2026 A ENTIDADE ANEXOU UM NOVO PLANO CONTUDO APRESENTA INCONSISTÊNCIAS. AGUARDANDO UM NOVO PLANO. REUNIÃO COM ASSESSORES EM 14/12/2026"
+    "observacao": "Em 18/12/2026 enviado para a SEMPLAN para validação"
   },
   {
     "vereador": "JOÃO PEREIRA",
@@ -1452,8 +1452,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Solicitação de Cotas",
-    "observacao": "CONVÊNIO ASSINADO EM 15/12/2026 solicitação de cotas enviada em 16/12/2026"
+    "situacao": "Em execução",
+    "observacao": "Em 18/12/2026 empenho 8237/2026"
   },
   {
     "vereador": "LEONDIDAS JÚNIOR",
@@ -1468,8 +1468,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Está na SEMPLAN",
-    "observacao": "Em 21/09/2026 Plano de trabalho inserido no SECIEPI. Processo devolvido para a SEMPLAN conforme orientação."
+    "situacao": "Finalizada, não executada",
+    "observacao": "Em 21/09/2026 Plano de trabalho inserido no SECIEPI. Processo devolvido para a SEMPLAN conforme orientação. Finalizada pela SEMPLAN dia 16/12/2026"
   },
   {
     "vereador": "LEONDIDAS JÚNIOR",
@@ -1484,8 +1484,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Validada",
-    "observacao": "Em 16/12/2026 contrato em produção"
+    "situacao": "Em execução",
+    "observacao": "Contrato foi assinado em 17/12/2026"
   },
   {
     "vereador": "LEONDIDAS JÚNIOR",
@@ -1549,7 +1549,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Aguardando alteração da SEMPLAN"
+    "observacao": "Enviado ao GAB-PRES-FMS PARA ASSINATURA DO CONVÊNIO"
   },
   {
     "vereador": "LUCY SOARES",
@@ -1596,8 +1596,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Solicitação de Cotas",
-    "observacao": "Convenio publicado. Solicitação de cotas enviada em 16/12/2026"
+    "situacao": "Em execução",
+    "observacao": "Empenho 8239/2026 emitido18/12/2026"
   },
   {
     "vereador": "LUIS LOBÃO",
@@ -1868,8 +1868,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Impedimento Técnico",
-    "observacao": "NO SECIEPI CONSTA IMPEDIMENTO TECNICOEm atenção a Solicitação - GEPLAN-FMS (17706132) requisitando informações sobre a situação da proposta EP 6/2026 Roncallin, junto ao SECIEPI para fins análise técnica e posterior deliberação superior desta Fundação; informamos que a atualização foi feita posterior a inserção no plano de trabalho no SEI, o que justifica o não envio para análise de viabilidade técnica considerando que o sistema oficial de cadastro, ajustes e mudanças de status é feita no SECIEPI com análise do órgão gestor SEMPLAN e posterior envio para análise do órgão executor. Cabe ressaltar que faremos a análise da revisão, feita no SECIEPI, com envio a FMS em caso de conformidade."
+    "situacao": "Em validação",
+    "observacao": "Em 18/12/2026 enviado para assinatura da Presidente, falta decisão administrativa"
   },
   {
     "vereador": "RONCALLIN",
@@ -1965,7 +1965,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Devolvido para a FMS 18.12.26"
+    "observacao": "Devolvido para a FMS 18.12.26. Entidade está alterando o plano e anexando certidões"
   },
   {
     "vereador": "SAMUEL ALENCAR",
@@ -2140,8 +2140,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Validada",
-    "observacao": "CONVENIO ENVIADO PARA PUBLICAÇÃO EM 16/12/2026"
+    "situacao": "Em execução",
+    "observacao": "Nota de empenho 8233/2026 emitida"
   },
   {
     "vereador": "VALDEMIR VIRGINO",
@@ -2365,7 +2365,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "16/12/2026 convênio enviado para assinatura do GAB-PRES-FMS"
+    "observacao": "Em 18/12/2026 convênio enviado para publicação"
   },
   {
     "vereador": "ZÉ FILHO",
@@ -2397,7 +2397,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Enviada para SEMPLAN para validação"
+    "observacao": "Enviado para publicação em 18/12/2026"
   },
   {
     "vereador": "ZÉ NETO",
