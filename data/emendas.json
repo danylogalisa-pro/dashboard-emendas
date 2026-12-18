@@ -797,7 +797,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Enviado para a DRCAA em 16/12/2026"
+    "observacao": "Enviada para validação em 18/12/2026"
   },
   {
     "vereador": "ENZO SAMUEL",
@@ -813,7 +813,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Enviado para a DRCAA em 16/12/2026"
+    "observacao": "Enviada para validação em 18/12/2026"
   },
   {
     "vereador": "ENZO SAMUEL",
@@ -1956,16 +1956,16 @@
     "ano": 2026,
     "processo": "00046.009603/2025-65",
     "emenda": "6/2026",
-    "projeto": "Realização de mutirões de consultas para redução de fila de espera de regulação pela FMS: Oftalmologia, Ortopedia e taumatologia, Cardiologia e Neuro,. Projeto Mutirão da Visão: Um olhar para o futuro – Zona Sudeste. O Mutirão do Olho Diabético constitui iniciativa de caráter técnico, assistencial e humanitário voltada à promoção da saúde ocular, prevenção da cegueira evitável, identificação precoce, diagnóstico e tratamento das principais doenças oftalmológicas de maior prevalência e impacto funcional e social, com ênfase na patologia retinopatia diabética.",
-    "diretoria": "DRCAA",
+    "projeto": "Implementação de AÇÕES de EDUCAÇÃO permanente no âmbito da assistência à saúde da FMS. PLANO DE TRABALHO APERFEIÇOAMENTO DAS PRÁTICAS ASSISTENCIAIS EM URGÊNCIA E EMERGÊNCIA.",
+    "diretoria": "DAE",
     "tipo": "INDIRETA",
-    "beneficiario": "Associação Piauiense Desenvolver – APD",
+    "beneficiario": "Associação de Apoio Assistencial, Cultural e Educacional Maria do Amparo-AACEMA",
     "valor": 1168000.0,
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Impedimento Técnico",
-    "observacao": "Impedimento técnico em 08/12/2026 a pedido do vereador"
+    "situacao": "Em validação",
+    "observacao": "Devolvido para a FMS 18.12.26"
   },
   {
     "vereador": "SAMUEL ALENCAR",
