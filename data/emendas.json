@@ -2361,11 +2361,11 @@
     "tipo": "INDIRETA",
     "beneficiario": "Clínica Batista Peggy Pemble",
     "valor": 1168000.0,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 1168000.0,
     "valorPago": 0.0,
-    "percentualPago": 0,
-    "situacao": "Validada",
-    "observacao": "Em 18/12/2026 convênio enviado para publicação"
+    "percentualPago": 0.0,
+    "situacao": "Em execução",
+    "observacao": "Nota de Empenho 8255/2026 (17800351) assianada em 22/12/2026"
   },
   {
     "vereador": "ZÉ FILHO",
@@ -2393,11 +2393,11 @@
     "tipo": "INDIRETA",
     "beneficiario": "Clínica Batista Peggy Pemble",
     "valor": 1168000.0,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 1168000.0,
     "valorPago": 0.0,
-    "percentualPago": 0,
-    "situacao": "Validada",
-    "observacao": "Em 21/12/2026 enviada solicitação de cota  orçamentária para SEMPLAN"
+    "percentualPago": 0.0,
+    "situacao": "Em execução",
+    "observacao": "Nota de Empenho 8256/2026 (17800754) assinada em 22/12/2026"
   },
   {
     "vereador": "ZÉ NETO",
