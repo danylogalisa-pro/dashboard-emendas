@@ -76,8 +76,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "Em 21/12/2026 foi enviado para a FMS"
+    "situacao": "Validada",
+    "observacao": "Em 23/12/2026 foi validada e enviada para DCP para anáilse das cotações e minuta de convenio."
   },
   {
     "vereador": "ALUÍSIO SAMPAIO",
@@ -144,7 +144,7 @@
     "observacao": ""
   },
   {
-    "vereador": "Processo da licitação: 00045.023247/2026-33 EDITAL DE PREGÃO ELETRÔNICO Nº 144/2026 (equipamentos hospitalares): ATA DE REGISTRO DE PREÇOS Nº 00077/2026 PREGÃO ELETRÔNICO Nº 144/2026 EM 21/12/2026 ENVIADO AO NÚCLEO DE CONTRATOS PARA LAVRATURA E PROVIDENCIA,. Processo de Licitação: 00045.056673/2025-22 ASSINATURA DA ATA DE REGISTRO DE PREÇOS Nº 00069/2026 - PREGÃO ELETRÔNICO Nº 78/2026 EM 12/11/2026 Nota de Empenho 7114/2026 (17316114), Nota de Empenho 7204/2026 (17385272) e Nota de Empenho 7205/2026 (17385431) foram assinados e enviados para as empresas. EM 21/12/2026 FOI EMITIDO O Nota de Empenho 8260/2026 (17801782) E Nota de Empenho 8264/2026 (17802094)",
+    "vereador": "ANA FIDELIS",
     "ano": 2027,
     "processo": "SEM PROCESSO",
     "emenda": "2/2027",
@@ -313,11 +313,11 @@
     "tipo": "INDIRETA",
     "beneficiario": "Comunidade Terapêutica Hebron",
     "valor": 1168000.0,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 1168000.0,
     "valorPago": 0.0,
-    "percentualPago": 0,
-    "situacao": "Validada",
-    "observacao": "PUBLICADO EM 18/12/2026. Em 21/12/2026 foi solicitado cota orçamentária"
+    "percentualPago": 0.0,
+    "situacao": "Em execução",
+    "observacao": "Empenho 8360 emitido em 21/12/2026"
   },
   {
     "vereador": "CARLOS RIBEIRO",
@@ -345,11 +345,11 @@
     "tipo": "INDIRETA",
     "beneficiario": "Comunidade Terapêutica Hebron",
     "valor": 1168000.0,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 1168000.0,
     "valorPago": 0.0,
-    "percentualPago": 0,
-    "situacao": "Validada",
-    "observacao": "PUBLICADO EM 18/12/2026 . Solicitação de empenho enviada para GEFIN em 21/12/2026"
+    "percentualPago": 0.0,
+    "situacao": "Em execução",
+    "observacao": "Empenho 8361 emitido em 21/12/2026"
   },
   {
     "vereador": "CARPEJANNE GOMES",
@@ -492,8 +492,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "Planos anexados em 21/12/2026"
+    "situacao": "Validada",
+    "observacao": "Emenda validada em 23/12/2026 enviada para DCP para análise das cotações e para NUGC para minuta de convênio."
   },
   {
     "vereador": "DEOLINDO MOURA",
@@ -537,9 +537,9 @@
     "tipo": "INDIRETA",
     "beneficiario": "Clínica Batista Peggy Pemble",
     "valor": 1168000.0,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 1168000.0,
     "valorPago": 0.0,
-    "percentualPago": 0,
+    "percentualPago": 0.0,
     "situacao": "Em execução",
     "observacao": "Empenho emitido  8243/2026 em 18/12/2026. Enviado para controladoria em 21/12/2026."
   },
@@ -569,11 +569,11 @@
     "tipo": "INDIRETA",
     "beneficiario": "Clínica Batista Peggy Pemble",
     "valor": 1168000.0,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 1168000.0,
     "valorPago": 0.0,
-    "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "Enviado para o GAB-PRES-FMS para assinatura do termo de fomento em 18/12/2026. AGUARDANDO ASSINATURA DA PRESIDENTE E ENVIO PARA PUBLICAÇÃO. ENVIADO PARA DAB INDICAR GESTOR EM 20/12/2026"
+    "percentualPago": 0.0,
+    "situacao": "Em execução",
+    "observacao": "Nota de Empenho 8367/2026 (17811868) emitida em 21/12/2026"
   },
   {
     "vereador": "EDUARDO DRAGA ALANA",
@@ -652,8 +652,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "RETORNOU PARA A FMS EM 11/12/2026.EMENDA EM ANÁLISE, FALTA PARECER TÉCNICO. OBJETO ESTÁ CADASTRADO ERRADO. FOI ALTERADO O OBJETO EM 18/12/25026 CONTUDO CONTINUA ERRADO. CONSULTA EM 20/12/2026"
+    "situacao": "Validada",
+    "observacao": "Enviada para publicação em 23/12/2026"
   },
   {
     "vereador": "ELZUILA CALISTO",
@@ -669,7 +669,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Enviado para publicação em 21/12/2026, portaria gestor enviado para o GAB-PRES-FMS"
+    "observacao": "Enviada solicitação de cota em 23/12/2026"
   },
   {
     "vereador": "ELZUILA CALISTO",
@@ -684,8 +684,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "Novo plano anexado em 21/12/2026"
+    "situacao": "Validada",
+    "observacao": "Validada em 23/12/2026 enviada para DCP para conferir cotações e fazer minuta de Convênio"
   },
   {
     "vereador": "ELZUILA CALISTO",
@@ -797,7 +797,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Validada em 18/12/20265. AGUARDANDO CERTIDÕES ATUALIZADAS DO INSITUTO RIZO"
+    "observacao": "enviada para publicação em 23/12/2026"
   },
   {
     "vereador": "ENZO SAMUEL",
@@ -813,7 +813,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Validada em 18/12/20265. AGUARDANDO CERTIDÕES ATUALIZADAS DO INSITUTO RIZO"
+    "observacao": "enviada para publicação em 23/12/2026"
   },
   {
     "vereador": "ENZO SAMUEL",
@@ -825,11 +825,11 @@
     "tipo": "INDIRETA",
     "beneficiario": "Clínica Batista Peggy Pemble",
     "valor": 500000.0,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 500000.0,
     "valorPago": 0.0,
-    "percentualPago": 0,
+    "percentualPago": 0.0,
     "situacao": "Validada",
-    "observacao": "Em 18/12/2026 enviado ao GAB-PRES-FMS PARA ASSINATURA. ENVIADO PARA A DAB INDICAR O GESTOR."
+    "observacao": "Nota de Empenho 8364/2026 (17811492) enviada em 23/12/2026"
   },
   {
     "vereador": "ENZO SAMUEL",
@@ -985,11 +985,11 @@
     "tipo": "INDIRETA",
     "beneficiario": "Clínica Batista Peggy Pemble",
     "valor": 412280.0,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 412280.0,
     "valorPago": 0.0,
-    "percentualPago": 0,
-    "situacao": "Validada",
-    "observacao": "Convênio Publicado em 18/12/2026. Portaria de indicação gestor enviada para publicação em 21/12/2026"
+    "percentualPago": 0.0,
+    "situacao": "Em execução",
+    "observacao": "Nota de Empenho 8369/2026 (17812026) emitida em 21/12/2026"
   },
   {
     "vereador": "FERNANDO LIMA",
@@ -1001,11 +1001,11 @@
     "tipo": "INDIRETA",
     "beneficiario": "Comunidade Terapêutica Hebron",
     "valor": 1168000.0,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 1168000.0,
     "valorPago": 0.0,
-    "percentualPago": 0,
-    "situacao": "Validada",
-    "observacao": "Termo de fomento foi publicado em 18/12/2026. Solicitação de empenho foi realizada em 21/12/2026"
+    "percentualPago": 0.0,
+    "situacao": "Em execução",
+    "observacao": "Nota de Empenho8359/2026 emitida em 21/12/2026"
   },
   {
     "vereador": "GUSTAVO CARVALHO",
@@ -1036,8 +1036,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "Emenda retornou em 14/12/2026. FUNACI irá produzir um novo plano"
+    "situacao": "Validada",
+    "observacao": "Em 23/12/2026 foi validada e enviada para DCP conferir as cotações e elabora a minuta do convenio"
   },
   {
     "vereador": "ISMAEL SILVA",
@@ -1100,8 +1100,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "EM 10/12/2026 FOI ENVIADO PARECER TÉCNICO PARA A ENTIDADE PARA AJUSTES. EM 15/12/2026 OCORREU UMA REUNIÃO COM OS REPRESENTANTES. ATÉ O MOMENTO SEM RESPOSTA. presidência ainda não emitiu decisão administrativa"
+    "situacao": "Validada",
+    "observacao": "Enviada para dcp para cotação e minuta de TF em 23/12/2026"
   },
   {
     "vereador": "ISMAEL SILVA",
@@ -1145,11 +1145,11 @@
     "tipo": "INDIRETA",
     "beneficiario": "Associação de Apoio Assistencial, Cultural e Educacional Maria do Amparo-AACEMA",
     "valor": 660000.0,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 660000.0,
     "valorPago": 0.0,
-    "percentualPago": 0,
-    "situacao": "Validada",
-    "observacao": "Emenda validada em 19/12/2026"
+    "percentualPago": 0.0,
+    "situacao": "Em execução",
+    "observacao": "Nota de empenho 8371 emitida em 23/12/202"
   },
   {
     "vereador": "JAMES GUERRA",
@@ -1229,7 +1229,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Validada em 18/12/2026. Termo de Fomento assinado pela AACEMA"
+    "observacao": "Validada em 18/12/2026. Termo de Fomento assinado pela AACEMA. Solicitação de cota enviada em 23/12/2026"
   },
   {
     "vereador": "JOÃO PEREIRA",
@@ -1389,7 +1389,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Foi devolvido para a FMS em 21/12/2026"
+    "observacao": "Validada em 23/12/2026 enviada para dcp para conferir cotações e elaborar minuta convenio"
   },
   {
     "vereador": "JUCA ALVES",
@@ -1545,11 +1545,11 @@
     "tipo": "INDIRETA",
     "beneficiario": "Clínica Batista Peggy Pemble",
     "valor": 1168000.0,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 1168000.0,
     "valorPago": 0.0,
-    "percentualPago": 0,
-    "situacao": "Validada",
-    "observacao": "Convênio enviado para publicação em 21/12/2026."
+    "percentualPago": 0.0,
+    "situacao": "Em execução",
+    "observacao": "Nota de empenho 8366/2026 emitida em 21/12/2026"
   },
   {
     "vereador": "LUCY SOARES",
@@ -1593,9 +1593,9 @@
     "tipo": "INDIRETA",
     "beneficiario": "Clínica Batista Peggy Pemble",
     "valor": 1168000.0,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 1168000.0,
     "valorPago": 0.0,
-    "percentualPago": 0,
+    "percentualPago": 0.0,
     "situacao": "Em execução",
     "observacao": "Empenho 8239/2026 emitido18/12/2026"
   },
@@ -1865,11 +1865,11 @@
     "tipo": "INDIRETA",
     "beneficiario": "Clínica Batista Peggy Pemble",
     "valor": 1168000.0,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 1168000.0,
     "valorPago": 0.0,
-    "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "Em 18/12/2026 enviado para assinatura da Presidente, falta decisão administrativa"
+    "percentualPago": 0.0,
+    "situacao": "Em execução",
+    "observacao": "Nota de empenho8362  emitida em 21/12/2026"
   },
   {
     "vereador": "RONCALLIN",
@@ -2137,9 +2137,9 @@
     "tipo": "INDIRETA",
     "beneficiario": "Clínica Batista Peggy Pemble",
     "valor": 1168000.0,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 1168000.0,
     "valorPago": 0.0,
-    "percentualPago": 0,
+    "percentualPago": 0.0,
     "situacao": "Em execução",
     "observacao": "Nota de empenho 8233/2026 emitida"
   },
@@ -2236,8 +2236,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "Em 14/12/2026 um novo plano foi anexado"
+    "situacao": "Validada",
+    "observacao": "Em 23/12/2026 foi validada e enviada para dcp conferir cotações e fazer minuta de convenio"
   },
   {
     "vereador": "VENANCIO",
@@ -2252,8 +2252,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Em validação",
-    "observacao": "Enviado para a FMS em 16/12/2026"
+    "situacao": "Validada",
+    "observacao": "Validada em 23/12/2026. Enviada para DCP para conferir cotações e elaborar minuta de convênio."
   },
   {
     "vereador": "VENANCIO",
@@ -2269,7 +2269,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Emenda validada em 19/12/2026"
+    "observacao": "cotas liberadas em 23/12/2026"
   },
   {
     "vereador": "VENANCIO",
