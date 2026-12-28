@@ -69,7 +69,7 @@
     "processo": "00046.009362/2025-73",
     "emenda": "1/2026",
     "projeto": "Realização de multirões de consultas para redução de fila de espera de regulação pela FMS: Oftalmologia, Ortopedia e taumatologia, Cardiologia e Neuro",
-    "diretoria": "DRCAA",
+    "diretoria": "DAE",
     "tipo": "INDIRETA",
     "beneficiario": "Fundação Padre Antonio Dante Civiero – FUNACI",
     "valor": 1168000.0,
@@ -77,7 +77,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Em 23/12/2026 foi validada e enviada para DCP para anáilse das cotações e minuta de convenio."
+    "observacao": "EXTRATO CONVÊNIO PUBLICADO EM 28/12/2026"
   },
   {
     "vereador": "ALUÍSIO SAMPAIO",
@@ -314,10 +314,10 @@
     "beneficiario": "Comunidade Terapêutica Hebron",
     "valor": 1168000.0,
     "valorEmpenhado": 1168000.0,
-    "valorPago": 0.0,
-    "percentualPago": 0.0,
+    "valorPago": 1168000.0,
+    "percentualPago": 100.0,
     "situacao": "Em execução",
-    "observacao": "Empenho 8360 emitido em 21/12/2026"
+    "observacao": "Empenho 8360 emitido em 21/12/2026. pagamento Realizado em 28/12/2026"
   },
   {
     "vereador": "CARLOS RIBEIRO",
@@ -346,10 +346,10 @@
     "beneficiario": "Comunidade Terapêutica Hebron",
     "valor": 1168000.0,
     "valorEmpenhado": 1168000.0,
-    "valorPago": 0.0,
-    "percentualPago": 0.0,
+    "valorPago": 1168000.0,
+    "percentualPago": 100.0,
     "situacao": "Em execução",
-    "observacao": "Empenho 8361 emitido em 21/12/2026"
+    "observacao": "Empenho 8360 emitido em 21/12/2026. pagamento Realizado em 28/12/2026"
   },
   {
     "vereador": "CARPEJANNE GOMES",
@@ -493,7 +493,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Emenda validada em 23/12/2026 enviada para DCP para análise das cotações e para NUGC para minuta de convênio."
+    "observacao": "EXTRATO CONVÊNIO PUBLICADO EM 28/12/2026"
   },
   {
     "vereador": "DEOLINDO MOURA",
@@ -570,10 +570,10 @@
     "beneficiario": "Clínica Batista Peggy Pemble",
     "valor": 1168000.0,
     "valorEmpenhado": 1168000.0,
-    "valorPago": 0.0,
-    "percentualPago": 0.0,
+    "valorPago": 467200.0,
+    "percentualPago": 40.0,
     "situacao": "Em execução",
-    "observacao": "Nota de Empenho 8367/2026 (17811868) emitida em 21/12/2026"
+    "observacao": "Nota de Empenho 8367/2026 (17811868) emitida em 21/12/2026. pagamento realizado em 23/12/2026"
   },
   {
     "vereador": "EDUARDO DRAGA ALANA",
@@ -653,7 +653,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Enviada para publicação em 23/12/2026"
+    "observacao": "Enviada para publicação em 23/12/2026. AGUARDANDO PUBLICAÇÃO. enviado para DAB para indicar gestor"
   },
   {
     "vereador": "ELZUILA CALISTO",
@@ -665,11 +665,11 @@
     "tipo": "INDIRETA",
     "beneficiario": "Clínica Batista Peggy Pemble",
     "valor": 200000.0,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 200000.0,
     "valorPago": 0.0,
-    "percentualPago": 0,
-    "situacao": "Validada",
-    "observacao": "Enviada solicitação de cota em 23/12/2026"
+    "percentualPago": 0.0,
+    "situacao": "Em execução",
+    "observacao": "Empenho 8384/2026 emitido em 28/12/2026"
   },
   {
     "vereador": "ELZUILA CALISTO",
@@ -677,7 +677,7 @@
     "processo": "00046.009463/2025-62",
     "emenda": "1/2026",
     "projeto": "Realização de multirões de consultas para redução de fila de espera de regulação pela FMS: Oftalmologia, Ortopedia e taumatologia, Cardiologia e Neuro. PROJETO ORTOPEDIA FUNCIONAL - CUIDAR E REABILITAR",
-    "diretoria": "DRCAA",
+    "diretoria": "DAE",
     "tipo": "INDIRETA",
     "beneficiario": "Fundação Padre Antonio Dante Civiero – FUNACI",
     "valor": 707000.0,
@@ -685,7 +685,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Validada em 23/12/2026 enviada para DCP para conferir cotações e fazer minuta de Convênio"
+    "observacao": "EXTRATO CONVÊNIO PUBLICADO EM 28/12/2026"
   },
   {
     "vereador": "ELZUILA CALISTO",
@@ -793,11 +793,11 @@
     "tipo": "INDIRETA",
     "beneficiario": "Associação Brasileira de Pesquisa e Tratamentos Multidisciplinares da Paralisia Cerebral - Instituto Rizo Movement",
     "valor": 334000.0,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 334000.0,
     "valorPago": 0.0,
-    "percentualPago": 0,
-    "situacao": "Validada",
-    "observacao": "enviada para publicação em 23/12/2026"
+    "percentualPago": 0.0,
+    "situacao": "Em execução",
+    "observacao": "Empenho 8401/2026 emitido em 28/12/2026"
   },
   {
     "vereador": "ENZO SAMUEL",
@@ -812,8 +812,8 @@
     "valorEmpenhado": 0.0,
     "valorPago": 0.0,
     "percentualPago": 0,
-    "situacao": "Validada",
-    "observacao": "enviada para publicação em 23/12/2026"
+    "situacao": "Em execução",
+    "observacao": "Empenho 8412/2026 emitido em 28/12/2026"
   },
   {
     "vereador": "ENZO SAMUEL",
@@ -826,10 +826,10 @@
     "beneficiario": "Clínica Batista Peggy Pemble",
     "valor": 500000.0,
     "valorEmpenhado": 500000.0,
-    "valorPago": 0.0,
-    "percentualPago": 0.0,
-    "situacao": "Validada",
-    "observacao": "Nota de Empenho 8364/2026 (17811492) enviada em 23/12/2026"
+    "valorPago": 200000.0,
+    "percentualPago": 40.0,
+    "situacao": "Em execução",
+    "observacao": "Nota de Empenho 8364/2026 (17811492). Primeiro pagamento realizado."
   },
   {
     "vereador": "ENZO SAMUEL",
@@ -1037,7 +1037,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Em 23/12/2026 foi validada e enviada para DCP conferir as cotações e elabora a minuta do convenio"
+    "observacao": "EXTRATO CONVÊNIO PUBLICADO EM 28/12/2026"
   },
   {
     "vereador": "ISMAEL SILVA",
@@ -1146,8 +1146,8 @@
     "beneficiario": "Associação de Apoio Assistencial, Cultural e Educacional Maria do Amparo-AACEMA",
     "valor": 660000.0,
     "valorEmpenhado": 660000.0,
-    "valorPago": 0.0,
-    "percentualPago": 0.0,
+    "valorPago": 660000.0,
+    "percentualPago": 100.0,
     "situacao": "Em execução",
     "observacao": "Nota de empenho 8371 emitida em 23/12/202"
   },
@@ -1225,11 +1225,11 @@
     "tipo": "INDIRETA",
     "beneficiario": "Associação de Apoio Assistencial, Cultural e Educacional Maria do Amparo-AACEMA",
     "valor": 917728.09,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 917728.09,
     "valorPago": 0.0,
-    "percentualPago": 0,
-    "situacao": "Validada",
-    "observacao": "Validada em 18/12/2026. Termo de Fomento assinado pela AACEMA. Solicitação de cota enviada em 23/12/2026"
+    "percentualPago": 0.0,
+    "situacao": "Em execução",
+    "observacao": "Empenho feito em 28/12/2026"
   },
   {
     "vereador": "JOÃO PEREIRA",
@@ -1321,9 +1321,9 @@
     "tipo": "DIRETA",
     "beneficiario": "FMS",
     "valor": 411000.0,
-    "valorEmpenhado": 0,
+    "valorEmpenhado": 410978.64,
     "valorPago": 0.0,
-    "percentualPago": 0,
+    "percentualPago": 0.0,
     "situacao": "Em execução",
     "observacao": "Empenhada em 14/12/2026."
   },
@@ -1381,7 +1381,7 @@
     "processo": "00046.009542/2025-63",
     "emenda": "5/2026",
     "projeto": "Realização de multirões de consultas para redução de fila de espera de regulação pela FMS: Oftalmologia, Ortopedia e taumatologia, Cardiologia e Neuro",
-    "diretoria": "DAB",
+    "diretoria": "DAE",
     "tipo": "INDIRETA",
     "beneficiario": "Fundação Padre Antonio Dante Civiero – FUNACI",
     "valor": 1168000.0,
@@ -1389,7 +1389,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Em validação",
-    "observacao": "Validada em 23/12/2026 enviada para dcp para conferir cotações e elaborar minuta convenio"
+    "observacao": "EXTRATO CONVÊNIO PUBLICADO EM 28/12/2026"
   },
   {
     "vereador": "JUCA ALVES",
@@ -1449,9 +1449,9 @@
     "tipo": "INDIRETA",
     "beneficiario": "Clínica Batista Peggy Pemble",
     "valor": 822000.0,
-    "valorEmpenhado": 0.0,
-    "valorPago": 0.0,
-    "percentualPago": 0,
+    "valorEmpenhado": 822000.0,
+    "valorPago": 328800.0,
+    "percentualPago": 40.0,
     "situacao": "Em execução",
     "observacao": "Em 18/12/2026 empenho 8237/2026"
   },
@@ -1594,10 +1594,10 @@
     "beneficiario": "Clínica Batista Peggy Pemble",
     "valor": 1168000.0,
     "valorEmpenhado": 1168000.0,
-    "valorPago": 0.0,
-    "percentualPago": 0.0,
+    "valorPago": 467200.0,
+    "percentualPago": 40.0,
     "situacao": "Em execução",
-    "observacao": "Empenho 8239/2026 emitido18/12/2026"
+    "observacao": "Empenho 8239/2026 emitido18/12/2026. Realizado primeiro pagamento em 23/12/2026"
   },
   {
     "vereador": "LUIS LOBÃO",
@@ -2138,8 +2138,8 @@
     "beneficiario": "Clínica Batista Peggy Pemble",
     "valor": 1168000.0,
     "valorEmpenhado": 1168000.0,
-    "valorPago": 0.0,
-    "percentualPago": 0.0,
+    "valorPago": 467200.0,
+    "percentualPago": 40.0,
     "situacao": "Em execução",
     "observacao": "Nota de empenho 8233/2026 emitida"
   },
@@ -2229,7 +2229,7 @@
     "processo": "00046.009614/2025-59",
     "emenda": "1/2026",
     "projeto": "Realização de multirões de consultas para redução de fila de espera de regulação pela FMS: Oftalmologia, Ortopedia e taumatologia, Cardiologia e Neuro",
-    "diretoria": "DRCAA",
+    "diretoria": "DAE",
     "tipo": "INDIRETA",
     "beneficiario": "Fundação Padre Antonio Dante Civiero – FUNACI",
     "valor": 501000.0,
@@ -2237,7 +2237,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Em 23/12/2026 foi validada e enviada para dcp conferir cotações e fazer minuta de convenio"
+    "observacao": "EXTRATO CONVÊNIO PUBLICADO EM 28/12/2026"
   },
   {
     "vereador": "VENANCIO",
@@ -2245,7 +2245,7 @@
     "processo": "00046.009615/2025-32",
     "emenda": "2/2026",
     "projeto": "Realização de multirões de consultas para redução de fila de espera de regulação pela FMS: Oftalmologia, Ortopedia e taumatologia, Cardiologia e Neuro.  PROJETO ORTOPEDIA FUNCIONAL - CUIDAR E REABILITAR",
-    "diretoria": "DRCAA",
+    "diretoria": "DAE",
     "tipo": "INDIRETA",
     "beneficiario": "Fundação Padre Antonio Dante Civiero – FUNACI",
     "valor": 267000.0,
@@ -2253,7 +2253,7 @@
     "valorPago": 0.0,
     "percentualPago": 0,
     "situacao": "Validada",
-    "observacao": "Validada em 23/12/2026. Enviada para DCP para conferir cotações e elaborar minuta de convênio."
+    "observacao": "EXTRATO CONVÊNIO PUBLICADO EM 28/12/2026"
   },
   {
     "vereador": "VENANCIO",
@@ -2265,11 +2265,11 @@
     "tipo": "INDIRETA",
     "beneficiario": "Associação de Apoio Assistencial, Cultural e Educacional Maria do Amparo-AACEMA",
     "valor": 400000.0,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 400000.0,
     "valorPago": 0.0,
-    "percentualPago": 0,
-    "situacao": "Validada",
-    "observacao": "cotas liberadas em 23/12/2026"
+    "percentualPago": 0.0,
+    "situacao": "Em execução",
+    "observacao": "Empenho realizado em 28/12/2026"
   },
   {
     "vereador": "VENANCIO",
@@ -2362,10 +2362,10 @@
     "beneficiario": "Clínica Batista Peggy Pemble",
     "valor": 1168000.0,
     "valorEmpenhado": 1168000.0,
-    "valorPago": 0.0,
-    "percentualPago": 0.0,
+    "valorPago": 467200.0,
+    "percentualPago": 40.0,
     "situacao": "Em execução",
-    "observacao": "Nota de Empenho 8255/2026 (17800351) assianada em 22/12/2026"
+    "observacao": "Nota de Empenho 8255/2026 (17800351) assianada em 22/12/2026. Primeiro pagamento realizado"
   },
   {
     "vereador": "ZÉ FILHO",
@@ -2394,10 +2394,10 @@
     "beneficiario": "Clínica Batista Peggy Pemble",
     "valor": 1168000.0,
     "valorEmpenhado": 1168000.0,
-    "valorPago": 0.0,
-    "percentualPago": 0.0,
+    "valorPago": 467200.0,
+    "percentualPago": 40.0,
     "situacao": "Em execução",
-    "observacao": "Nota de Empenho 8256/2026 (17800754) assinada em 22/12/2026"
+    "observacao": "Nota de Empenho 8256/2026 (17800754) assinada em 22/12/2026. Primeiro pagamento realizado."
   },
   {
     "vereador": "ZÉ NETO",
