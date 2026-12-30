@@ -73,10 +73,10 @@
     "tipo": "INDIRETA",
     "beneficiario": "Fundação Padre Antonio Dante Civiero – FUNACI",
     "valor": 1168000.0,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 1168000.0,
     "valorPago": 0.0,
-    "percentualPago": 0,
-    "situacao": "Validada",
+    "percentualPago": 0.0,
+    "situacao": "Em execução",
     "observacao": "Cota liberada em 29/12/2026"
   },
   {
@@ -489,10 +489,10 @@
     "tipo": "INDIRETA",
     "beneficiario": "Fundação Padre Antonio Dante Civiero – FUNACI",
     "valor": 1168000.0,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 1168000.0,
     "valorPago": 0.0,
-    "percentualPago": 0,
-    "situacao": "Validada",
+    "percentualPago": 0.0,
+    "situacao": "Em execução",
     "observacao": "Cota liberada em 29/12/2026"
   },
   {
@@ -650,8 +650,8 @@
     "beneficiario": "Clínica Batista Peggy Pemble",
     "valor": 200000.0,
     "valorEmpenhado": 200000.0,
-    "valorPago": 0.0,
-    "percentualPago": 0.0,
+    "valorPago": 80000.0,
+    "percentualPago": 40.0,
     "situacao": "Em execução",
     "observacao": "Enviada para publicação em 23/12/2026. AGUARDANDO PUBLICAÇÃO. enviado para DAB para indicar gestor"
   },
@@ -681,10 +681,10 @@
     "tipo": "INDIRETA",
     "beneficiario": "Fundação Padre Antonio Dante Civiero – FUNACI",
     "valor": 707000.0,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 707000.0,
     "valorPago": 0.0,
-    "percentualPago": 0,
-    "situacao": "Validada",
+    "percentualPago": 0.0,
+    "situacao": "Em execução",
     "observacao": "Cota liberada em 29/12/2026"
   },
   {
@@ -809,9 +809,9 @@
     "tipo": "INDIRETA",
     "beneficiario": "Associação Brasileira de Pesquisa e Tratamentos Multidisciplinares da Paralisia Cerebral - Instituto Rizo Movement",
     "valor": 334000.0,
-    "valorEmpenhado": 0.0,
-    "valorPago": 0.0,
-    "percentualPago": 0,
+    "valorEmpenhado": 334000.0,
+    "valorPago": 167000.0,
+    "percentualPago": 50.0,
     "situacao": "Em execução",
     "observacao": "Empenho 8412/2026 emitido em 28/12/2026"
   },
@@ -1033,10 +1033,10 @@
     "tipo": "INDIRETA",
     "beneficiario": "Fundação Padre Antonio Dante Civiero – FUNACI",
     "valor": 1168000.0,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 1168000.0,
     "valorPago": 0.0,
-    "percentualPago": 0,
-    "situacao": "Validada",
+    "percentualPago": 0.0,
+    "situacao": "Em execução",
     "observacao": "Cota liberada em 29/12/2026"
   },
   {
@@ -1385,10 +1385,10 @@
     "tipo": "INDIRETA",
     "beneficiario": "Fundação Padre Antonio Dante Civiero – FUNACI",
     "valor": 1168000.0,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 1168000.0,
     "valorPago": 0.0,
-    "percentualPago": 0,
-    "situacao": "Em validação",
+    "percentualPago": 0.0,
+    "situacao": "Em execução",
     "observacao": "Cota liberada em 29/12/2026"
   },
   {
@@ -2233,10 +2233,10 @@
     "tipo": "INDIRETA",
     "beneficiario": "Fundação Padre Antonio Dante Civiero – FUNACI",
     "valor": 501000.0,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 501000.0,
     "valorPago": 0.0,
-    "percentualPago": 0,
-    "situacao": "Validada",
+    "percentualPago": 0.0,
+    "situacao": "Em execução",
     "observacao": "Cota liberada em 29/12/2026"
   },
   {
@@ -2249,10 +2249,10 @@
     "tipo": "INDIRETA",
     "beneficiario": "Fundação Padre Antonio Dante Civiero – FUNACI",
     "valor": 267000.0,
-    "valorEmpenhado": 0.0,
+    "valorEmpenhado": 267000.0,
     "valorPago": 0.0,
-    "percentualPago": 0,
-    "situacao": "Validada",
+    "percentualPago": 0.0,
+    "situacao": "Em execução",
     "observacao": "Cota liberada em 29/12/2026"
   },
   {
