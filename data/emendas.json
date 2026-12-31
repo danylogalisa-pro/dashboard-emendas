@@ -349,7 +349,7 @@
     "valorPago": 1168000.0,
     "percentualPago": 100.0,
     "situacao": "Em execução",
-    "observacao": "Empenho 8360 emitido em 21/12/2026."
+    "observacao": "pagamento realizado em 30/12/2026"
   },
   {
     "vereador": "CARPEJANNE GOMES",
@@ -1002,10 +1002,10 @@
     "beneficiario": "Comunidade Terapêutica Hebron",
     "valor": 1168000.0,
     "valorEmpenhado": 1168000.0,
-    "valorPago": 0.0,
-    "percentualPago": 0.0,
+    "valorPago": 1168000.0,
+    "percentualPago": 100.0,
     "situacao": "Em execução",
-    "observacao": "Nota de Empenho8359/2026 emitida em 21/12/2026"
+    "observacao": "Pagamento realizado em 30/12/2026"
   },
   {
     "vereador": "GUSTAVO CARVALHO",
@@ -1097,11 +1097,11 @@
     "tipo": "INDIRETA",
     "beneficiario": "ASSOCIACÃO DOS AMIGOS E FAMILIARES DA PESSOA COM AUTISMO – AAFAPA - PRISMAS",
     "valor": 300000.0,
-    "valorEmpenhado": 0.0,
-    "valorPago": 0.0,
-    "percentualPago": 0,
-    "situacao": "Validada",
-    "observacao": "Enviada para dcp para cotação e minuta de TF em 23/12/2026"
+    "valorEmpenhado": 300000.0,
+    "valorPago": 224600.0,
+    "percentualPago": 74.87,
+    "situacao": "Em execução",
+    "observacao": "Pagamento da primeira parcela realizado em 30/12/2026"
   },
   {
     "vereador": "ISMAEL SILVA",
@@ -1226,10 +1226,10 @@
     "beneficiario": "Associação de Apoio Assistencial, Cultural e Educacional Maria do Amparo-AACEMA",
     "valor": 917728.09,
     "valorEmpenhado": 917728.09,
-    "valorPago": 0.0,
-    "percentualPago": 0.0,
+    "valorPago": 917728.09,
+    "percentualPago": 100.0,
     "situacao": "Em execução",
-    "observacao": "Empenho feito em 28/12/2026"
+    "observacao": "pagamento realizado em 30/12/2026"
   },
   {
     "vereador": "JOÃO PEREIRA",
@@ -1386,10 +1386,10 @@
     "beneficiario": "Fundação Padre Antonio Dante Civiero – FUNACI",
     "valor": 1168000.0,
     "valorEmpenhado": 1168000.0,
-    "valorPago": 0.0,
-    "percentualPago": 0.0,
+    "valorPago": 584000.0,
+    "percentualPago": 50.0,
     "situacao": "Em execução",
-    "observacao": "Cota liberada em 29/12/2026"
+    "observacao": "Pagamento realizado em 29/12/20216"
   },
   {
     "vereador": "JUCA ALVES",
@@ -1962,10 +1962,10 @@
     "beneficiario": "Associação de Apoio Assistencial, Cultural e Educacional Maria do Amparo-AACEMA",
     "valor": 1168000.0,
     "valorEmpenhado": 1167993.34,
-    "valorPago": 0.0,
-    "percentualPago": 0.0,
+    "valorPago": 1167993.34,
+    "percentualPago": 100.0,
     "situacao": "Em execução",
-    "observacao": "Empenhado em 29/12/2026"
+    "observacao": "Pagamento realizado em 30/12/2026"
   },
   {
     "vereador": "SAMUEL ALENCAR",
@@ -2266,10 +2266,10 @@
     "beneficiario": "Associação de Apoio Assistencial, Cultural e Educacional Maria do Amparo-AACEMA",
     "valor": 400000.0,
     "valorEmpenhado": 400000.0,
-    "valorPago": 0.0,
-    "percentualPago": 0.0,
+    "valorPago": 400000.0,
+    "percentualPago": 100.0,
     "situacao": "Em execução",
-    "observacao": "Empenho realizado em 28/12/2026"
+    "observacao": "Pagamento realizado em 30/12/2026"
   },
   {
     "vereador": "VENANCIO",
